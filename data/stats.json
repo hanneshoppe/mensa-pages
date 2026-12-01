@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-01T04:20:29Z",
+  "dataAsOf": "2026-12-01T07:27:14Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,37 +57,37 @@
     {
       "name": "FUSION meal",
       "days": 62,
-      "dishDays": 602,
+      "dishDays": 604,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-01",
       "diet": {
         "vegan": 135,
         "vegetarian": 255,
         "fish": 11,
-        "meat": 201,
+        "meat": 203,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 602,
+          "n": 604,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
           "p75": 15.5,
           "max": 18.5,
-          "mean": 11.57
+          "mean": 11.58
         },
         "internal": {
-          "n": 602,
+          "n": 604,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
           "p75": 12.9,
           "max": 15.5,
-          "mean": 9.52
+          "mean": 9.53
         },
         "students": {
-          "n": 602,
+          "n": 604,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 85,
-    "dishDays": 1690,
+    "dishDays": 1692,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-01",
     "diet": {
       "vegan": 246,
       "vegetarian": 703,
       "fish": 43,
-      "meat": 589,
+      "meat": 591,
       "unclassified": 109
     },
     "prices": {
       "external": {
-        "n": 1690,
+        "n": 1692,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.64
       },
       "internal": {
-        "n": 1690,
+        "n": 1692,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.98
       },
       "students": {
-        "n": 1690,
+        "n": 1692,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -12932,6 +12932,53 @@
       "lastSeen": "2026-11-17",
       "dates": [
         "2026-11-17"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 15.5,
+          "sd": null,
+          "min": 15.5,
+          "max": 15.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.5,
+          "sd": null,
+          "min": 12.5,
+          "max": 12.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.5,
+          "sd": null,
+          "min": 8.5,
+          "max": 8.5
+        }
+      }
+    },
+    {
+      "id": 743,
+      "name": "Beef Stew with Red Wine Sauce",
+      "nameDe": "Rindsvoressen Rotweinsauce",
+      "facility": "FUSION meal",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 1,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "dates": [
+        "2026-12-01"
       ],
       "gapsWeekdays": [],
       "meanGapWeekdays": null,
@@ -31668,6 +31715,53 @@
       }
     },
     {
+      "id": 744,
+      "name": "Spicy Chicken Red Curry",
+      "nameDe": "Spicy Poulet Red Curry",
+      "facility": "FUSION meal",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 1,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "dates": [
+        "2026-12-01"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 14.5,
+          "sd": null,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.9,
+          "sd": null,
+          "min": 12.9,
+          "max": 12.9
+        },
+        "students": {
+          "n": 1,
+          "mean": 10.5,
+          "sd": null,
+          "min": 10.5,
+          "max": 10.5
+        }
+      }
+    },
+    {
       "id": 398,
       "name": "Spicy Dak-Glabi",
       "nameDe": "Spicy Dak-Glabi",
@@ -42135,7 +42229,7 @@
     {
       "facility": "FUSION meal",
       "line": "MEATWORKS",
-      "dishDays": 71,
+      "dishDays": 72,
       "dishes": [
         {
           "id": 194,
@@ -42282,6 +42376,17 @@
           "lastSeen": "2026-10-01",
           "dates": [
             "2026-10-01"
+          ]
+        },
+        {
+          "id": 743,
+          "name": "Beef Stew with Red Wine Sauce",
+          "nameDe": "Rindsvoressen Rotweinsauce",
+          "count": 1,
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "dates": [
+            "2026-12-01"
           ]
         },
         {
@@ -44964,7 +45069,7 @@
     {
       "facility": "FUSION meal",
       "line": "WORLD OF ASIA",
-      "dishDays": 73,
+      "dishDays": 74,
       "dishes": [
         {
           "id": 161,
@@ -45473,6 +45578,17 @@
           "lastSeen": "2026-10-07",
           "dates": [
             "2026-10-07"
+          ]
+        },
+        {
+          "id": 744,
+          "name": "Spicy Chicken Red Curry",
+          "nameDe": "Spicy Poulet Red Curry",
+          "count": 1,
+          "firstSeen": "2026-12-01",
+          "lastSeen": "2026-12-01",
+          "dates": [
+            "2026-12-01"
           ]
         },
         {
