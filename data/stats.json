@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-02T06:55:47Z",
+  "dataAsOf": "2026-12-02T07:15:16Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,43 +57,43 @@
     {
       "name": "FUSION meal",
       "days": 63,
-      "dishDays": 613,
+      "dishDays": 615,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-02",
       "diet": {
-        "vegan": 138,
+        "vegan": 139,
         "vegetarian": 258,
         "fish": 11,
-        "meat": 206,
+        "meat": 207,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 613,
+          "n": 615,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
           "p75": 15.5,
           "max": 18.5,
-          "mean": 11.58
+          "mean": 11.59
         },
         "internal": {
-          "n": 613,
+          "n": 615,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
           "p75": 12.9,
           "max": 15.5,
-          "mean": 9.53
+          "mean": 9.54
         },
         "students": {
-          "n": 613,
+          "n": 615,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
           "p75": 8.9,
           "max": 12.5,
-          "mean": 7.12
+          "mean": 7.13
         }
       }
     },
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 86,
-    "dishDays": 1714,
+    "dishDays": 1716,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-02",
     "diet": {
-      "vegan": 251,
+      "vegan": 252,
       "vegetarian": 712,
       "fish": 43,
-      "meat": 598,
+      "meat": 599,
       "unclassified": 110
     },
     "prices": {
       "external": {
-        "n": 1714,
+        "n": 1716,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.64
       },
       "internal": {
-        "n": 1714,
+        "n": 1716,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,13 +174,13 @@
         "mean": 11.98
       },
       "students": {
-        "n": 1714,
+        "n": 1716,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
         "p75": 10.5,
         "max": 13.8,
-        "mean": 9.04
+        "mean": 9.05
       }
     }
   },
@@ -22402,6 +22402,53 @@
       }
     },
     {
+      "id": 751,
+      "name": "Gyros Burger",
+      "nameDe": "Gyros Burger",
+      "facility": "FUSION meal",
+      "diet": "vegan",
+      "dietDays": {
+        "vegan": 1,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 16.9,
+          "sd": null,
+          "min": 16.9,
+          "max": 16.9
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.9,
+          "sd": null,
+          "min": 12.9,
+          "max": 12.9
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.9,
+          "sd": null,
+          "min": 8.9,
+          "max": 8.9
+        }
+      }
+    },
+    {
       "id": 354,
       "name": "Gyros Stifado",
       "nameDe": "Gyros Stifado",
@@ -28341,6 +28388,53 @@
       "lastSeen": "2026-11-02",
       "dates": [
         "2026-11-02"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 14.5,
+          "sd": null,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.9,
+          "sd": null,
+          "min": 12.9,
+          "max": 12.9
+        },
+        "students": {
+          "n": 1,
+          "mean": 10.5,
+          "sd": null,
+          "min": 10.5,
+          "max": 10.5
+        }
+      }
+    },
+    {
+      "id": 752,
+      "name": "Pork Strips with Hoisin Sauce ",
+      "nameDe": "Schweinsgeschnetzeltes Hoisin Sauce ",
+      "facility": "FUSION meal",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 1,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "dates": [
+        "2026-12-02"
       ],
       "gapsWeekdays": [],
       "meanGapWeekdays": null,
@@ -44107,7 +44201,7 @@
     {
       "facility": "FUSION meal",
       "line": "VEGAN",
-      "dishDays": 67,
+      "dishDays": 68,
       "dishes": [
         {
           "id": 474,
@@ -44411,6 +44505,17 @@
           "lastSeen": "2026-10-07",
           "dates": [
             "2026-10-07"
+          ]
+        },
+        {
+          "id": 751,
+          "name": "Gyros Burger",
+          "nameDe": "Gyros Burger",
+          "count": 1,
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "dates": [
+            "2026-12-02"
           ]
         },
         {
@@ -45456,7 +45561,7 @@
     {
       "facility": "FUSION meal",
       "line": "WORLD OF ASIA",
-      "dishDays": 75,
+      "dishDays": 76,
       "dishes": [
         {
           "id": 161,
@@ -45910,6 +46015,17 @@
           "lastSeen": "2026-11-02",
           "dates": [
             "2026-11-02"
+          ]
+        },
+        {
+          "id": 752,
+          "name": "Pork Strips with Hoisin Sauce ",
+          "nameDe": "Schweinsgeschnetzeltes Hoisin Sauce ",
+          "count": 1,
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "dates": [
+            "2026-12-02"
           ]
         },
         {
