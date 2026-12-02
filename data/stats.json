@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-02T12:24:10Z",
+  "dataAsOf": "2026-12-02T12:44:40Z",
   "priceGroups": [
     "students",
     "internal",
@@ -14,19 +14,19 @@
     {
       "name": "food market",
       "days": 86,
-      "dishDays": 696,
+      "dishDays": 697,
       "firstSeen": "2026-08-05",
       "lastSeen": "2026-12-02",
       "diet": {
         "vegan": 113,
         "vegetarian": 168,
         "fish": 32,
-        "meat": 273,
+        "meat": 274,
         "unclassified": 110
       },
       "prices": {
         "external": {
-          "n": 696,
+          "n": 697,
           "min": 7.5,
           "p25": 14.5,
           "median": 15.5,
@@ -35,7 +35,7 @@
           "mean": 15.91
         },
         "internal": {
-          "n": 696,
+          "n": 697,
           "min": 7.5,
           "p25": 11.5,
           "median": 12.5,
@@ -44,7 +44,7 @@
           "mean": 12.91
         },
         "students": {
-          "n": 696,
+          "n": 697,
           "min": 5.0,
           "p25": 7.0,
           "median": 8.5,
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 86,
-    "dishDays": 1716,
+    "dishDays": 1717,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-02",
     "diet": {
       "vegan": 252,
       "vegetarian": 712,
       "fish": 43,
-      "meat": 599,
+      "meat": 600,
       "unclassified": 110
     },
     "prices": {
       "external": {
-        "n": 1716,
+        "n": 1717,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.64
       },
       "internal": {
-        "n": 1716,
+        "n": 1717,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,13 +174,13 @@
         "mean": 11.98
       },
       "students": {
-        "n": 1716,
+        "n": 1717,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
         "p75": 10.5,
         "max": 13.8,
-        "mean": 9.05
+        "mean": 9.04
       }
     }
   },
@@ -22778,6 +22778,53 @@
       }
     },
     {
+      "id": 753,
+      "name": "Hot & Smoky Chicken Nuggets",
+      "nameDe": "Chicken Nuggets Hot & Smoky",
+      "facility": "food market",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 1,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 15.5,
+          "sd": null,
+          "min": 15.5,
+          "max": 15.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.5,
+          "sd": null,
+          "min": 12.5,
+          "max": 12.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.5,
+          "sd": null,
+          "min": 8.5,
+          "max": 8.5
+        }
+      }
+    },
+    {
       "id": 227,
       "name": "Hot & Smoky Chicken Wings",
       "nameDe": "Chicken Wings Hot & Smoky",
@@ -37869,7 +37916,7 @@
     {
       "facility": "food market",
       "line": "fire",
-      "dishDays": 97,
+      "dishDays": 98,
       "dishes": [
         {
           "id": 209,
@@ -38378,6 +38425,17 @@
           "lastSeen": "2026-10-23",
           "dates": [
             "2026-10-23"
+          ]
+        },
+        {
+          "id": 753,
+          "name": "Hot & Smoky Chicken Nuggets",
+          "nameDe": "Chicken Nuggets Hot & Smoky",
+          "count": 1,
+          "firstSeen": "2026-12-02",
+          "lastSeen": "2026-12-02",
+          "dates": [
+            "2026-12-02"
           ]
         },
         {
