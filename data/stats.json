@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-03T11:42:20Z",
+  "dataAsOf": "2026-12-03T11:51:18Z",
   "priceGroups": [
     "students",
     "internal",
@@ -14,7 +14,7 @@
     {
       "name": "food market",
       "days": 87,
-      "dishDays": 706,
+      "dishDays": 707,
       "firstSeen": "2026-08-05",
       "lastSeen": "2026-12-03",
       "diet": {
@@ -22,11 +22,11 @@
         "vegetarian": 169,
         "fish": 32,
         "meat": 278,
-        "unclassified": 113
+        "unclassified": 114
       },
       "prices": {
         "external": {
-          "n": 706,
+          "n": 707,
           "min": 7.5,
           "p25": 14.5,
           "median": 15.5,
@@ -35,7 +35,7 @@
           "mean": 15.91
         },
         "internal": {
-          "n": 706,
+          "n": 707,
           "min": 7.5,
           "p25": 11.5,
           "median": 12.5,
@@ -44,7 +44,7 @@
           "mean": 12.91
         },
         "students": {
-          "n": 706,
+          "n": 707,
           "min": 5.0,
           "p25": 7.0,
           "median": 8.5,
@@ -144,7 +144,7 @@
   "overall": {
     "name": "all",
     "days": 87,
-    "dishDays": 1740,
+    "dishDays": 1741,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-03",
     "diet": {
@@ -152,11 +152,11 @@
       "vegetarian": 720,
       "fish": 43,
       "meat": 608,
-      "unclassified": 113
+      "unclassified": 114
     },
     "prices": {
       "external": {
-        "n": 1740,
+        "n": 1741,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.64
       },
       "internal": {
-        "n": 1740,
+        "n": 1741,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.98
       },
       "students": {
-        "n": 1740,
+        "n": 1741,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -7032,6 +7032,56 @@
       "dates": [
         "2026-09-14",
         "2026-11-30"
+      ],
+      "gapsWeekdays": [
+        55
+      ],
+      "meanGapWeekdays": 55.0,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 2,
+          "mean": 14.5,
+          "sd": 0.0,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "internal": {
+          "n": 2,
+          "mean": 11.5,
+          "sd": 0.0,
+          "min": 11.5,
+          "max": 11.5
+        },
+        "students": {
+          "n": 2,
+          "mean": 7.0,
+          "sd": 0.0,
+          "min": 7.0,
+          "max": 7.0
+        }
+      }
+    },
+    {
+      "id": 241,
+      "name": "Gnocchi with Burratella",
+      "nameDe": "Gnocchi Burratella",
+      "facility": "food market",
+      "diet": "unclassified",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 2
+      },
+      "count": 2,
+      "firstSeen": "2026-09-17",
+      "lastSeen": "2026-12-03",
+      "dates": [
+        "2026-09-17",
+        "2026-12-03"
       ],
       "gapsWeekdays": [
         55
@@ -21518,53 +21568,6 @@
       "lastSeen": "2026-09-21",
       "dates": [
         "2026-09-21"
-      ],
-      "gapsWeekdays": [],
-      "meanGapWeekdays": null,
-      "sdGapWeekdays": null,
-      "prediction": null,
-      "prices": {
-        "external": {
-          "n": 1,
-          "mean": 14.5,
-          "sd": null,
-          "min": 14.5,
-          "max": 14.5
-        },
-        "internal": {
-          "n": 1,
-          "mean": 11.5,
-          "sd": null,
-          "min": 11.5,
-          "max": 11.5
-        },
-        "students": {
-          "n": 1,
-          "mean": 7.0,
-          "sd": null,
-          "min": 7.0,
-          "max": 7.0
-        }
-      }
-    },
-    {
-      "id": 241,
-      "name": "Gnocchi with Burratella",
-      "nameDe": "Gnocchi Burratella",
-      "facility": "food market",
-      "diet": "unclassified",
-      "dietDays": {
-        "vegan": 0,
-        "vegetarian": 0,
-        "fish": 0,
-        "meat": 0,
-        "unclassified": 1
-      },
-      "count": 1,
-      "firstSeen": "2026-09-17",
-      "lastSeen": "2026-09-17",
-      "dates": [
-        "2026-09-17"
       ],
       "gapsWeekdays": [],
       "meanGapWeekdays": null,
@@ -39073,7 +39076,7 @@
     {
       "facility": "food market",
       "line": "green daily",
-      "dishDays": 96,
+      "dishDays": 97,
       "dishes": [
         {
           "id": 52,
@@ -39159,6 +39162,18 @@
           "dates": [
             "2026-08-05",
             "2026-10-28"
+          ]
+        },
+        {
+          "id": 241,
+          "name": "Gnocchi with Burratella",
+          "nameDe": "Gnocchi Burratella",
+          "count": 2,
+          "firstSeen": "2026-09-17",
+          "lastSeen": "2026-12-03",
+          "dates": [
+            "2026-09-17",
+            "2026-12-03"
           ]
         },
         {
@@ -39513,17 +39528,6 @@
           "lastSeen": "2026-08-31",
           "dates": [
             "2026-08-31"
-          ]
-        },
-        {
-          "id": 241,
-          "name": "Gnocchi with Burratella",
-          "nameDe": "Gnocchi Burratella",
-          "count": 1,
-          "firstSeen": "2026-09-17",
-          "lastSeen": "2026-09-17",
-          "dates": [
-            "2026-09-17"
           ]
         },
         {
