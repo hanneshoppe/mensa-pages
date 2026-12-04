@@ -1741,24 +1741,24 @@ dish_id,date,facility,facility_id,line,name_en,name_de,diet,first_seen_at,last_s
 237,2026-12-03,food market,19,green daily,Rösti with Burratella,Rösti Burratella,unclassified,2026-12-03T04:17:43Z,2026-12-03T11:42:20Z,,7.0,11.5,14.5,375,2.0,3.9,11,0.77,2.3,0.6
 238,2026-12-03,food market,19,fire,Turkey breast,Truthahnbrust,meat,2026-12-03T04:17:43Z,2026-12-03T11:58:24Z,,8.5,12.5,15.5,344,3.8,2.7,9.2,0.62,1.3,0.3
 592,2026-12-04,FUSION meal,20,VEGAN,Banh Mi,Banh Mi,vegan,2026-12-04T04:01:27Z,2026-12-04T04:01:27Z,,8.9,12.9,16.9,,,,,,,
-760,2026-12-04,FUSION meal,20,WORLD OF ASIA VEGGIE,Chettinad Sweet Potato,Chettinad Sweet Potato,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,8.5,10.5,12.5,,,,,,,
-761,2026-12-04,FUSION meal,20,SOUL FOOD,Corn-Fed Chicken Alfredo,Maispoularde Alfredo,meat,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,12.5,15.5,18.5,,,,,,,
-765,2026-12-04,FUSION meal,20,VEGAN,Currywurst,Currywurst,vegan,2026-12-04T06:43:13Z,2026-12-04T06:43:13Z,,8.9,12.9,16.9,,,,,,,
-614,2026-12-04,FUSION meal,20,MEATWORKS,Ground Beef Steak,Rindshacksteak,meat,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,8.5,12.5,15.5,,,,,,,
-139,2026-12-04,FUSION meal,20,GLOBETROTTER,Hot Buffet,Warmes Buffet,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,2.5,2.9,3.4,,,,,,,
-762,2026-12-04,FUSION meal,20,WORLD OF ASIA,Pork Pad Thai,Pork-Pad Thai,meat,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,10.5,12.9,14.5,,,,,,,
-141,2026-12-04,FUSION meal,20,POWER KITCHEN,Protein Buffet,Protein Buffet,vegan,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,2.5,2.9,3.4,,,,,,,
-142,2026-12-04,FUSION meal,20,FRESH ISLAND,Salad Buffet,Salat Buffet,vegan,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,2.5,2.9,3.4,,,,,,,
-763,2026-12-04,FUSION meal,20,VEGGIE,Stuffed Bell Peppers & Feta,Gefüllte Paprika & Feta,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,7.0,11.5,14.5,,,,,,,
-1,2026-12-04,Mendokoro,16,Shi,Chicken Tonkatsu Bowl,Chicken Tonkatsu Bowl,meat,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,13.8,15.8,18.8,733,5.8,3.8,29,1.06,6.1,0.5
-318,2026-12-04,Mendokoro,16,Roku,Kimchi ramen,Kimchi Ramen,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,12.5,14.5,17.5,314,1.4,1.5,1.8,0.48,1.3,0.2
-3,2026-12-04,Mendokoro,16,Ichi,Miso Ramen,Miso Ramen,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,10.5,12.5,15.5,293,2.8,3.6,10,1.22,0.9,0.2
-4,2026-12-04,Mendokoro,16,Ni,Shoyu Ramen,Shoyu Ramen,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,10.5,12.5,15.5,308,2.9,3.7,11,1.30,0.8,0.2
-107,2026-12-04,Mendokoro,16,San,Tantanmen Ramen,Tantanmen Ramen,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,12.5,14.5,17.5,312,3.8,3.5,10,1.29,0.9,0.2
-764,2026-12-04,food market,19,grill,Beef Calvados,Beef Calvados,meat,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,10.5,13.5,16.5,489,6.2,2.5,16,0.50,2.6,1.0
-33,2026-12-04,food market,19,green delight,Choose 5,Choose 5,unclassified,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,9.9,13.9,16.9,0.0,0.0,0.0,0.0,0.00,0.0,0.0
-108,2026-12-04,food market,19,pasta della nonna,Farfalle with Buffalo Mozzarella,Farfalle alla bufala,unclassified,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,9.5,13.5,16.5,729,6.7,6.0,22,0.74,1.9,2.2
-49,2026-12-04,food market,19,pasta classica vegi,Ground Meat with Horn-Shaped Pasta,G`hacktes mit Hörnli,vegan,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,7.0,11.5,14.5,574,4.7,1.2,26,0.32,3.5,0.5
-249,2026-12-04,food market,19,fire,Japan Bowl,Japan Bowl,fish,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,8.5,12.5,15.5,744,6.7,3.7,29,1.30,7.5,0.5
-250,2026-12-04,food market,19,green daily,Pan-Fried Spätzli with a Fried Egg,Spätzlipfanne mit Spiegelei,unclassified,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,7.0,11.5,14.5,630,6.0,7.6,15,0.86,1.4,2.0
-64,2026-12-04,food market,19,pizza classica,Pizza Margherita,Pizza Margherita,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:43:13Z,,7.0,11.5,14.5,874,9.9,5.3,30,1.30,1.1,2.6
+760,2026-12-04,FUSION meal,20,WORLD OF ASIA VEGGIE,Chettinad Sweet Potato,Chettinad Sweet Potato,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,8.5,10.5,12.5,,,,,,,
+761,2026-12-04,FUSION meal,20,SOUL FOOD,Corn-Fed Chicken Alfredo,Maispoularde Alfredo,meat,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,12.5,15.5,18.5,,,,,,,
+765,2026-12-04,FUSION meal,20,VEGAN,Currywurst,Currywurst,vegan,2026-12-04T06:43:13Z,2026-12-04T06:51:43Z,,8.9,12.9,16.9,,,,,,,
+614,2026-12-04,FUSION meal,20,MEATWORKS,Ground Beef Steak,Rindshacksteak,meat,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,8.5,12.5,15.5,,,,,,,
+139,2026-12-04,FUSION meal,20,GLOBETROTTER,Hot Buffet,Warmes Buffet,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,2.5,2.9,3.4,,,,,,,
+762,2026-12-04,FUSION meal,20,WORLD OF ASIA,Pork Pad Thai,Pork-Pad Thai,meat,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,10.5,12.9,14.5,,,,,,,
+141,2026-12-04,FUSION meal,20,POWER KITCHEN,Protein Buffet,Protein Buffet,vegan,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,2.5,2.9,3.4,,,,,,,
+142,2026-12-04,FUSION meal,20,FRESH ISLAND,Salad Buffet,Salat Buffet,vegan,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,2.5,2.9,3.4,,,,,,,
+763,2026-12-04,FUSION meal,20,VEGGIE,Stuffed Bell Peppers & Feta,Gefüllte Paprika & Feta,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,7.0,11.5,14.5,,,,,,,
+1,2026-12-04,Mendokoro,16,Shi,Chicken Tonkatsu Bowl,Chicken Tonkatsu Bowl,meat,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,13.8,15.8,18.8,733,5.8,3.8,29,1.06,6.1,0.5
+318,2026-12-04,Mendokoro,16,Roku,Kimchi ramen,Kimchi Ramen,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,12.5,14.5,17.5,314,1.4,1.5,1.8,0.48,1.3,0.2
+3,2026-12-04,Mendokoro,16,Ichi,Miso Ramen,Miso Ramen,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,10.5,12.5,15.5,293,2.8,3.6,10,1.22,0.9,0.2
+4,2026-12-04,Mendokoro,16,Ni,Shoyu Ramen,Shoyu Ramen,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,10.5,12.5,15.5,308,2.9,3.7,11,1.30,0.8,0.2
+107,2026-12-04,Mendokoro,16,San,Tantanmen Ramen,Tantanmen Ramen,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,12.5,14.5,17.5,312,3.8,3.5,10,1.29,0.9,0.2
+764,2026-12-04,food market,19,grill,Beef Calvados,Beef Calvados,meat,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,10.5,13.5,16.5,489,6.2,2.5,16,0.50,2.6,1.0
+33,2026-12-04,food market,19,green delight,Choose 5,Choose 5,unclassified,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,9.9,13.9,16.9,0.0,0.0,0.0,0.0,0.00,0.0,0.0
+108,2026-12-04,food market,19,pasta della nonna,Farfalle with Buffalo Mozzarella,Farfalle alla bufala,unclassified,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,9.5,13.5,16.5,729,6.7,6.0,22,0.74,1.9,2.2
+49,2026-12-04,food market,19,pasta classica vegi,Ground Meat with Horn-Shaped Pasta,G`hacktes mit Hörnli,vegan,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,7.0,11.5,14.5,574,4.7,1.2,26,0.32,3.5,0.5
+249,2026-12-04,food market,19,fire,Japan Bowl,Japan Bowl,fish,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,8.5,12.5,15.5,744,6.7,3.7,29,1.30,7.5,0.5
+250,2026-12-04,food market,19,green daily,Pan-Fried Spätzli with a Fried Egg,Spätzlipfanne mit Spiegelei,unclassified,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,7.0,11.5,14.5,630,6.0,7.6,15,0.86,1.4,2.0
+64,2026-12-04,food market,19,pizza classica,Pizza Margherita,Pizza Margherita,vegetarian,2026-12-04T04:01:27Z,2026-12-04T06:51:43Z,,7.0,11.5,14.5,874,9.9,5.3,30,1.30,1.1,2.6
