@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-04T10:18:29Z",
+  "dataAsOf": "2026-12-04T12:18:13Z",
   "priceGroups": [
     "students",
     "internal",
@@ -14,7 +14,7 @@
     {
       "name": "food market",
       "days": 88,
-      "dishDays": 714,
+      "dishDays": 715,
       "firstSeen": "2026-08-05",
       "lastSeen": "2026-12-04",
       "diet": {
@@ -22,11 +22,11 @@
         "vegetarian": 170,
         "fish": 33,
         "meat": 279,
-        "unclassified": 117
+        "unclassified": 118
       },
       "prices": {
         "external": {
-          "n": 714,
+          "n": 715,
           "min": 7.5,
           "p25": 14.5,
           "median": 15.5,
@@ -35,7 +35,7 @@
           "mean": 15.91
         },
         "internal": {
-          "n": 714,
+          "n": 715,
           "min": 7.5,
           "p25": 11.5,
           "median": 12.5,
@@ -44,7 +44,7 @@
           "mean": 12.91
         },
         "students": {
-          "n": 714,
+          "n": 715,
           "min": 5.0,
           "p25": 7.0,
           "median": 8.5,
@@ -144,7 +144,7 @@
   "overall": {
     "name": "all",
     "days": 88,
-    "dishDays": 1763,
+    "dishDays": 1764,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-04",
     "diet": {
@@ -152,11 +152,11 @@
       "vegetarian": 728,
       "fish": 44,
       "meat": 613,
-      "unclassified": 117
+      "unclassified": 118
     },
     "prices": {
       "external": {
-        "n": 1763,
+        "n": 1764,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.63
       },
       "internal": {
-        "n": 1763,
+        "n": 1764,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.97
       },
       "students": {
-        "n": 1763,
+        "n": 1764,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -27514,6 +27514,53 @@
       }
     },
     {
+      "id": 766,
+      "name": "Pasta with Mascarpone",
+      "nameDe": "Pasta Mascarpone",
+      "facility": "food market",
+      "diet": "unclassified",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 1
+      },
+      "count": 1,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "dates": [
+        "2026-12-04"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 16.5,
+          "sd": null,
+          "min": 16.5,
+          "max": 16.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 13.5,
+          "sd": null,
+          "min": 13.5,
+          "max": 13.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 9.5,
+          "sd": null,
+          "min": 9.5,
+          "max": 9.5
+        }
+      }
+    },
+    {
       "id": 274,
       "name": "Pasta with Ratatouille",
       "nameDe": "Pasta con ratatouille",
@@ -42077,7 +42124,7 @@
     {
       "facility": "food market",
       "line": "pasta della nonna",
-      "dishDays": 96,
+      "dishDays": 97,
       "dishes": [
         {
           "id": 58,
@@ -42633,6 +42680,17 @@
           "lastSeen": "2026-10-27",
           "dates": [
             "2026-10-27"
+          ]
+        },
+        {
+          "id": 766,
+          "name": "Pasta with Mascarpone",
+          "nameDe": "Pasta Mascarpone",
+          "count": 1,
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "dates": [
+            "2026-12-04"
           ]
         },
         {
