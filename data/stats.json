@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-04T04:01:27Z",
+  "dataAsOf": "2026-12-04T06:43:13Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,11 +57,11 @@
     {
       "name": "FUSION meal",
       "days": 65,
-      "dishDays": 633,
+      "dishDays": 634,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-04",
       "diet": {
-        "vegan": 145,
+        "vegan": 146,
         "vegetarian": 264,
         "fish": 11,
         "meat": 213,
@@ -69,7 +69,7 @@
       },
       "prices": {
         "external": {
-          "n": 633,
+          "n": 634,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
@@ -78,16 +78,16 @@
           "mean": 11.59
         },
         "internal": {
-          "n": 633,
+          "n": 634,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
           "p75": 12.9,
           "max": 15.5,
-          "mean": 9.53
+          "mean": 9.54
         },
         "students": {
-          "n": 633,
+          "n": 634,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
@@ -144,11 +144,11 @@
   "overall": {
     "name": "all",
     "days": 88,
-    "dishDays": 1762,
+    "dishDays": 1763,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-04",
     "diet": {
-      "vegan": 260,
+      "vegan": 261,
       "vegetarian": 728,
       "fish": 44,
       "meat": 613,
@@ -156,7 +156,7 @@
     },
     "prices": {
       "external": {
-        "n": 1762,
+        "n": 1763,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.63
       },
       "internal": {
-        "n": 1762,
+        "n": 1763,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.97
       },
       "students": {
-        "n": 1762,
+        "n": 1763,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -19212,6 +19212,53 @@
       "lastSeen": "2026-11-12",
       "dates": [
         "2026-11-12"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 16.9,
+          "sd": null,
+          "min": 16.9,
+          "max": 16.9
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.9,
+          "sd": null,
+          "min": 12.9,
+          "max": 12.9
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.9,
+          "sd": null,
+          "min": 8.9,
+          "max": 8.9
+        }
+      }
+    },
+    {
+      "id": 765,
+      "name": "Currywurst",
+      "nameDe": "Currywurst",
+      "facility": "FUSION meal",
+      "diet": "vegan",
+      "dietDays": {
+        "vegan": 1,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "dates": [
+        "2026-12-04"
       ],
       "gapsWeekdays": [],
       "meanGapWeekdays": null,
@@ -44926,7 +44973,7 @@
     {
       "facility": "FUSION meal",
       "line": "VEGAN",
-      "dishDays": 70,
+      "dishDays": 71,
       "dishes": [
         {
           "id": 592,
@@ -45176,6 +45223,17 @@
           "lastSeen": "2026-11-12",
           "dates": [
             "2026-11-12"
+          ]
+        },
+        {
+          "id": 765,
+          "name": "Currywurst",
+          "nameDe": "Currywurst",
+          "count": 1,
+          "firstSeen": "2026-12-04",
+          "lastSeen": "2026-12-04",
+          "dates": [
+            "2026-12-04"
           ]
         },
         {
