@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-07T08:40:29Z",
+  "dataAsOf": "2026-12-07T11:40:05Z",
   "priceGroups": [
     "students",
     "internal",
@@ -14,11 +14,11 @@
     {
       "name": "food market",
       "days": 89,
-      "dishDays": 724,
+      "dishDays": 725,
       "firstSeen": "2026-08-05",
       "lastSeen": "2026-12-07",
       "diet": {
-        "vegan": 118,
+        "vegan": 119,
         "vegetarian": 172,
         "fish": 33,
         "meat": 282,
@@ -26,7 +26,7 @@
       },
       "prices": {
         "external": {
-          "n": 724,
+          "n": 725,
           "min": 7.5,
           "p25": 14.5,
           "median": 15.5,
@@ -35,7 +35,7 @@
           "mean": 15.91
         },
         "internal": {
-          "n": 724,
+          "n": 725,
           "min": 7.5,
           "p25": 11.5,
           "median": 12.5,
@@ -44,7 +44,7 @@
           "mean": 12.91
         },
         "students": {
-          "n": 724,
+          "n": 725,
           "min": 5.0,
           "p25": 7.0,
           "median": 8.5,
@@ -144,11 +144,11 @@
   "overall": {
     "name": "all",
     "days": 89,
-    "dishDays": 1787,
+    "dishDays": 1788,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-07",
     "diet": {
-      "vegan": 267,
+      "vegan": 268,
       "vegetarian": 737,
       "fish": 44,
       "meat": 620,
@@ -156,7 +156,7 @@
     },
     "prices": {
       "external": {
-        "n": 1787,
+        "n": 1788,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.63
       },
       "internal": {
-        "n": 1787,
+        "n": 1788,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.97
       },
       "students": {
-        "n": 1787,
+        "n": 1788,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -38451,6 +38451,53 @@
       }
     },
     {
+      "id": 775,
+      "name": "Yaki Wheat Noodles",
+      "nameDe": "Yaki Weizen Noodles",
+      "facility": "food market",
+      "diet": "vegan",
+      "dietDays": {
+        "vegan": 1,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "dates": [
+        "2026-12-07"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 16.5,
+          "sd": null,
+          "min": 16.5,
+          "max": 16.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 13.5,
+          "sd": null,
+          "min": 13.5,
+          "max": 13.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 9.5,
+          "sd": null,
+          "min": 9.5,
+          "max": 9.5
+        }
+      }
+    },
+    {
       "id": 647,
       "name": "Yassa Ganaar",
       "nameDe": "Yassa Ganaar",
@@ -42568,7 +42615,7 @@
     {
       "facility": "food market",
       "line": "pasta della nonna",
-      "dishDays": 99,
+      "dishDays": 100,
       "dishes": [
         {
           "id": 58,
@@ -43357,6 +43404,17 @@
           "lastSeen": "2026-09-01",
           "dates": [
             "2026-09-01"
+          ]
+        },
+        {
+          "id": 775,
+          "name": "Yaki Wheat Noodles",
+          "nameDe": "Yaki Weizen Noodles",
+          "count": 1,
+          "firstSeen": "2026-12-07",
+          "lastSeen": "2026-12-07",
+          "dates": [
+            "2026-12-07"
           ]
         }
       ]
