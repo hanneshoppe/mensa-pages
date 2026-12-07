@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-07T06:34:08Z",
+  "dataAsOf": "2026-12-07T06:56:26Z",
   "priceGroups": [
     "students",
     "internal",
@@ -84,7 +84,7 @@
           "median": 11.5,
           "p75": 12.9,
           "max": 15.5,
-          "mean": 9.53
+          "mean": 9.54
         },
         "students": {
           "n": 643,
@@ -37677,24 +37677,24 @@
       "prices": {
         "external": {
           "n": 1,
-          "mean": 16.5,
+          "mean": 18.5,
           "sd": null,
-          "min": 16.5,
-          "max": 16.5
+          "min": 18.5,
+          "max": 18.5
         },
         "internal": {
           "n": 1,
-          "mean": 13.5,
+          "mean": 15.5,
           "sd": null,
-          "min": 13.5,
-          "max": 13.5
+          "min": 15.5,
+          "max": 15.5
         },
         "students": {
           "n": 1,
-          "mean": 10.5,
+          "mean": 12.5,
           "sd": null,
-          "min": 10.5,
-          "max": 10.5
+          "min": 12.5,
+          "max": 12.5
         }
       }
     },
