@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-08T06:44:14Z",
+  "dataAsOf": "2026-12-08T06:52:25Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,11 +57,11 @@
     {
       "name": "FUSION meal",
       "days": 67,
-      "dishDays": 653,
+      "dishDays": 654,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-08",
       "diet": {
-        "vegan": 152,
+        "vegan": 153,
         "vegetarian": 271,
         "fish": 11,
         "meat": 219,
@@ -69,16 +69,16 @@
       },
       "prices": {
         "external": {
-          "n": 653,
+          "n": 654,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
           "p75": 15.5,
           "max": 18.5,
-          "mean": 11.59
+          "mean": 11.6
         },
         "internal": {
-          "n": 653,
+          "n": 654,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
@@ -87,7 +87,7 @@
           "mean": 9.54
         },
         "students": {
-          "n": 653,
+          "n": 654,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
@@ -144,11 +144,11 @@
   "overall": {
     "name": "all",
     "days": 90,
-    "dishDays": 1811,
+    "dishDays": 1812,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-08",
     "diet": {
-      "vegan": 272,
+      "vegan": 273,
       "vegetarian": 747,
       "fish": 44,
       "meat": 628,
@@ -156,7 +156,7 @@
     },
     "prices": {
       "external": {
-        "n": 1811,
+        "n": 1812,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.63
       },
       "internal": {
-        "n": 1811,
+        "n": 1812,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.97
       },
       "students": {
-        "n": 1811,
+        "n": 1812,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -18563,6 +18563,53 @@
           "sd": null,
           "min": 10.5,
           "max": 10.5
+        }
+      }
+    },
+    {
+      "id": 783,
+      "name": "Chopped Pea Protein",
+      "nameDe": "Erbsen-Protein Geahcktes",
+      "facility": "FUSION meal",
+      "diet": "vegan",
+      "dietDays": {
+        "vegan": 1,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 16.9,
+          "sd": null,
+          "min": 16.9,
+          "max": 16.9
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.9,
+          "sd": null,
+          "min": 12.9,
+          "max": 12.9
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.9,
+          "sd": null,
+          "min": 8.9,
+          "max": 8.9
         }
       }
     },
@@ -45988,7 +46035,7 @@
     {
       "facility": "FUSION meal",
       "line": "VEGAN",
-      "dishDays": 73,
+      "dishDays": 74,
       "dishes": [
         {
           "id": 592,
@@ -46161,6 +46208,17 @@
           "lastSeen": "2026-11-24",
           "dates": [
             "2026-11-24"
+          ]
+        },
+        {
+          "id": 783,
+          "name": "Chopped Pea Protein",
+          "nameDe": "Erbsen-Protein Geahcktes",
+          "count": 1,
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "dates": [
+            "2026-12-08"
           ]
         },
         {
