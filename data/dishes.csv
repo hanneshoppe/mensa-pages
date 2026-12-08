@@ -1787,28 +1787,29 @@ dish_id,date,facility,facility_id,line,name_en,name_de,diet,first_seen_at,last_s
 775,2026-12-07,food market,19,pasta della nonna,Yaki Wheat Noodles,Yaki Weizen Noodles,vegan,2026-12-07T11:40:05Z,2026-12-07T11:54:26Z,,9.5,13.5,16.5,562,5.5,4.2,21,2.19,3.7,0.6
 774,2026-12-07,food market,19,fire,Zurich-Style Sliced Pork,Schweinsgeschnetzeltes nach Zürcher Art,meat,2026-12-07T06:34:08Z,2026-12-07T11:54:26Z,,8.5,12.5,15.5,509,6.0,4.9,12,0.51,1.5,1.2
 319,2026-12-07,food market,19,pasta della nonna,novalue,Yaki Udon Noodles,vegan,2026-12-07T04:15:42Z,2026-12-07T04:15:42Z,,9.5,13.5,16.5,562,5.5,4.2,21,2.19,3.7,0.6
-654,2026-12-08,FUSION meal,20,WORLD OF ASIA VEGGIE,Bibimbap & Tofu,Bibimbap & Tofu,vegetarian,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,8.5,10.5,12.5,,,,,,,
-776,2026-12-08,FUSION meal,20,SOUL FOOD,Cheeseburger,Cheeseburger,meat,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,11.5,14.5,17.5,,,,,,,
+654,2026-12-08,FUSION meal,20,WORLD OF ASIA VEGGIE,Bibimbap & Tofu,Bibimbap & Tofu,vegetarian,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,8.5,10.5,12.5,,,,,,,
+776,2026-12-08,FUSION meal,20,SOUL FOOD,Cheeseburger,Cheeseburger,meat,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,11.5,14.5,17.5,,,,,,,
 783,2026-12-08,FUSION meal,20,VEGAN,Chopped Pea Protein,Erbsen-Protein Geahcktes,vegan,2026-12-08T06:52:25Z,2026-12-08T06:59:35Z,,8.9,12.9,16.9,,,,,,,
-777,2026-12-08,FUSION meal,20,MEATWORKS,Ground Beef Roast ,Rindhackbraten ,meat,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,8.5,12.5,15.5,,,,,,,
-139,2026-12-08,FUSION meal,20,GLOBETROTTER,Hot Buffet,Warmes Buffet,vegetarian,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,2.5,2.9,3.4,,,,,,,
+777,2026-12-08,FUSION meal,20,MEATWORKS,Ground Beef Roast ,Rindshackbraten ,meat,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,8.5,12.5,15.5,,,,,,,
+139,2026-12-08,FUSION meal,20,GLOBETROTTER,Hot Buffet,Warmes Buffet,vegetarian,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,2.5,2.9,3.4,,,,,,,
 463,2026-12-08,FUSION meal,20,WORLD OF ASIA,Lamb Rogan Josh,Lamm-Rogan Josh,meat,2026-12-08T04:14:42Z,2026-12-08T06:52:25Z,,10.5,12.9,14.5,,,,,,,
 778,2026-12-08,FUSION meal,20,VEGGIE,Penne al Pomodoro,Penne al Pomodoro,vegetarian,2026-12-08T04:14:42Z,2026-12-08T04:14:42Z,,7.0,11.5,14.5,,,,,,,
-141,2026-12-08,FUSION meal,20,POWER KITCHEN,Protein Buffet,Protein Buffet,vegan,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,2.5,2.9,3.4,,,,,,,
+141,2026-12-08,FUSION meal,20,POWER KITCHEN,Protein Buffet,Protein Buffet,vegan,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,2.5,2.9,3.4,,,,,,,
+785,2026-12-08,FUSION meal,20,VEGAN,Red Dhofar Pea Protein,Erbsen-Protein Red Dhofar,vegan,2026-12-08T07:14:16Z,2026-12-08T07:14:16Z,,8.9,12.9,16.9,,,,,,,
 779,2026-12-08,FUSION meal,20,VEGAN,Red Dhofar Stir-Fry ,Red Dhofar-Geschnetzeltes ,vegan,2026-12-08T04:14:42Z,2026-12-08T06:44:14Z,,8.9,12.9,16.9,,,,,,,
-142,2026-12-08,FUSION meal,20,FRESH ISLAND,Salad Buffet,Salat Buffet,vegan,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,2.5,2.9,3.4,,,,,,,
-782,2026-12-08,FUSION meal,20,VEGGIE,Spaghetti with Basil-Parmesan Sauce,Spaghetti - Basilikum-Parmesan Sauce,vegetarian,2026-12-08T06:44:14Z,2026-12-08T06:59:35Z,,7.0,11.5,14.5,,,,,,,
-784,2026-12-08,FUSION meal,20,WORLD OF ASIA,Turkey Curry,Truten Curry,meat,2026-12-08T06:59:35Z,2026-12-08T06:59:35Z,,10.5,12.9,14.5,,,,,,,
-1,2026-12-08,Mendokoro,16,Shi,Chicken Tonkatsu Bowl,Chicken Tonkatsu Bowl,meat,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,13.8,15.8,18.8,733,5.8,3.8,29,1.06,6.1,0.5
-318,2026-12-08,Mendokoro,16,Roku,Kimchi ramen,Kimchi Ramen,vegetarian,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,12.5,14.5,17.5,314,1.4,1.5,1.8,0.48,1.3,0.2
-3,2026-12-08,Mendokoro,16,Ichi,Miso Ramen,Miso Ramen,vegetarian,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,10.5,12.5,15.5,293,2.8,3.6,10,1.22,0.9,0.2
-4,2026-12-08,Mendokoro,16,Ni,Shoyu Ramen,Shoyu Ramen,vegetarian,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,10.5,12.5,15.5,308,2.9,3.7,11,1.30,0.8,0.2
-107,2026-12-08,Mendokoro,16,San,Tantanmen Ramen,Tantanmen Ramen,vegetarian,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,12.5,14.5,17.5,312,3.8,3.5,10,1.29,0.9,0.2
-33,2026-12-08,food market,19,green delight,Choose 5,Choose 5,unclassified,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,9.9,13.9,16.9,0.0,0.0,0.0,0.0,0.00,0.0,0.0
-780,2026-12-08,food market,19,grill,Double-decker,Doppeldecker,meat,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,10.5,13.5,16.5,640,8.7,6.6,14,0.83,1.3,4.1
-259,2026-12-08,food market,19,pizza mamma mia,Lahmacun,Lahmacun,meat,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,10.5,13.5,16.5,646,5.7,5.1,21,0.89,1.9,1.3
-57,2026-12-08,food market,19,green daily,Oriental Naan,Oriental Naan,vegan,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,7.0,11.5,14.5,468,3.1,4.0,14,0.72,2.7,0.6
-274,2026-12-08,food market,19,pasta classica vegi,Pasta with Ratatouille,Pasta con ratatouille,vegetarian,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,7.0,11.5,14.5,547,4.8,5.1,16,0.42,1.8,2.1
-64,2026-12-08,food market,19,pizza classica,Pizza Margherita,Pizza Margherita,vegetarian,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,7.0,11.5,14.5,837,9.2,5.4,28,1.25,1.2,2.5
-781,2026-12-08,food market,19,fire,Roasted Beef and Vegetable Moussaka,Roasted Beef & Vegetable Moussaka,meat,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,8.5,12.5,15.5,276,3.4,3.0,5.7,0.82,2.4,1.2
-277,2026-12-08,food market,19,pasta della nonna,Tortellini with Meat Filling,Tortellini alla carne,meat,2026-12-08T04:14:42Z,2026-12-08T06:59:35Z,,9.5,13.5,16.5,651,7.2,6.2,18,1.12,1.7,1.2
+142,2026-12-08,FUSION meal,20,FRESH ISLAND,Salad Buffet,Salat Buffet,vegan,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,2.5,2.9,3.4,,,,,,,
+782,2026-12-08,FUSION meal,20,VEGGIE,Spaghetti with Basil-Parmesan Sauce,Spaghetti - Basilikum-Parmesan Sauce,vegetarian,2026-12-08T06:44:14Z,2026-12-08T07:14:16Z,,7.0,11.5,14.5,,,,,,,
+784,2026-12-08,FUSION meal,20,WORLD OF ASIA,Turkey Curry,Truten Curry,meat,2026-12-08T06:59:35Z,2026-12-08T07:14:16Z,,10.5,12.9,14.5,,,,,,,
+1,2026-12-08,Mendokoro,16,Shi,Chicken Tonkatsu Bowl,Chicken Tonkatsu Bowl,meat,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,13.8,15.8,18.8,733,5.8,3.8,29,1.06,6.1,0.5
+318,2026-12-08,Mendokoro,16,Roku,Kimchi ramen,Kimchi Ramen,vegetarian,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,12.5,14.5,17.5,314,1.4,1.5,1.8,0.48,1.3,0.2
+3,2026-12-08,Mendokoro,16,Ichi,Miso Ramen,Miso Ramen,vegetarian,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,10.5,12.5,15.5,293,2.8,3.6,10,1.22,0.9,0.2
+4,2026-12-08,Mendokoro,16,Ni,Shoyu Ramen,Shoyu Ramen,vegetarian,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,10.5,12.5,15.5,308,2.9,3.7,11,1.30,0.8,0.2
+107,2026-12-08,Mendokoro,16,San,Tantanmen Ramen,Tantanmen Ramen,vegetarian,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,12.5,14.5,17.5,312,3.8,3.5,10,1.29,0.9,0.2
+33,2026-12-08,food market,19,green delight,Choose 5,Choose 5,unclassified,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,9.9,13.9,16.9,0.0,0.0,0.0,0.0,0.00,0.0,0.0
+780,2026-12-08,food market,19,grill,Double-decker,Doppeldecker,meat,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,10.5,13.5,16.5,640,8.7,6.6,14,0.83,1.3,4.1
+259,2026-12-08,food market,19,pizza mamma mia,Lahmacun,Lahmacun,meat,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,10.5,13.5,16.5,646,5.7,5.1,21,0.89,1.9,1.3
+57,2026-12-08,food market,19,green daily,Oriental Naan,Oriental Naan,vegan,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,7.0,11.5,14.5,468,3.1,4.0,14,0.72,2.7,0.6
+274,2026-12-08,food market,19,pasta classica vegi,Pasta with Ratatouille,Pasta con ratatouille,vegetarian,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,7.0,11.5,14.5,547,4.8,5.1,16,0.42,1.8,2.1
+64,2026-12-08,food market,19,pizza classica,Pizza Margherita,Pizza Margherita,vegetarian,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,7.0,11.5,14.5,837,9.2,5.4,28,1.25,1.2,2.5
+781,2026-12-08,food market,19,fire,Roasted Beef and Vegetable Moussaka,Roasted Beef & Vegetable Moussaka,meat,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,8.5,12.5,15.5,276,3.4,3.0,5.7,0.82,2.4,1.2
+277,2026-12-08,food market,19,pasta della nonna,Tortellini with Meat Filling,Tortellini alla carne,meat,2026-12-08T04:14:42Z,2026-12-08T07:14:16Z,,9.5,13.5,16.5,651,7.2,6.2,18,1.12,1.7,1.2

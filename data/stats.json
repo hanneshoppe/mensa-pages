@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-08T06:59:35Z",
+  "dataAsOf": "2026-12-08T07:14:16Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,11 +57,11 @@
     {
       "name": "FUSION meal",
       "days": 67,
-      "dishDays": 655,
+      "dishDays": 656,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-08",
       "diet": {
-        "vegan": 153,
+        "vegan": 154,
         "vegetarian": 271,
         "fish": 11,
         "meat": 220,
@@ -69,16 +69,16 @@
       },
       "prices": {
         "external": {
-          "n": 655,
+          "n": 656,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
           "p75": 15.5,
           "max": 18.5,
-          "mean": 11.6
+          "mean": 11.61
         },
         "internal": {
-          "n": 655,
+          "n": 656,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
@@ -87,7 +87,7 @@
           "mean": 9.55
         },
         "students": {
-          "n": 655,
+          "n": 656,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
@@ -144,11 +144,11 @@
   "overall": {
     "name": "all",
     "days": 90,
-    "dishDays": 1813,
+    "dishDays": 1814,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-08",
     "diet": {
-      "vegan": 273,
+      "vegan": 274,
       "vegetarian": 747,
       "fish": 44,
       "meat": 629,
@@ -156,7 +156,7 @@
     },
     "prices": {
       "external": {
-        "n": 1813,
+        "n": 1814,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.63
       },
       "internal": {
-        "n": 1813,
+        "n": 1814,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.97
       },
       "students": {
-        "n": 1813,
+        "n": 1814,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -23316,7 +23316,7 @@
     {
       "id": 777,
       "name": "Ground Beef Roast ",
-      "nameDe": "Rindhackbraten ",
+      "nameDe": "Rindshackbraten ",
       "facility": "FUSION meal",
       "diet": "meat",
       "dietDays": {
@@ -30783,6 +30783,53 @@
           "sd": null,
           "min": 7.0,
           "max": 7.0
+        }
+      }
+    },
+    {
+      "id": 785,
+      "name": "Red Dhofar Pea Protein",
+      "nameDe": "Erbsen-Protein Red Dhofar",
+      "facility": "FUSION meal",
+      "diet": "vegan",
+      "dietDays": {
+        "vegan": 1,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 16.9,
+          "sd": null,
+          "min": 16.9,
+          "max": 16.9
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.9,
+          "sd": null,
+          "min": 12.9,
+          "max": 12.9
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.9,
+          "sd": null,
+          "min": 8.9,
+          "max": 8.9
         }
       }
     },
@@ -44891,7 +44938,7 @@
         {
           "id": 777,
           "name": "Ground Beef Roast ",
-          "nameDe": "Rindhackbraten ",
+          "nameDe": "Rindshackbraten ",
           "count": 1,
           "firstSeen": "2026-12-08",
           "lastSeen": "2026-12-08",
@@ -46082,7 +46129,7 @@
     {
       "facility": "FUSION meal",
       "line": "VEGAN",
-      "dishDays": 74,
+      "dishDays": 75,
       "dishes": [
         {
           "id": 592,
@@ -46651,6 +46698,17 @@
           "lastSeen": "2026-11-25",
           "dates": [
             "2026-11-25"
+          ]
+        },
+        {
+          "id": 785,
+          "name": "Red Dhofar Pea Protein",
+          "nameDe": "Erbsen-Protein Red Dhofar",
+          "count": 1,
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "dates": [
+            "2026-12-08"
           ]
         },
         {
