@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-08T06:52:25Z",
+  "dataAsOf": "2026-12-08T06:59:35Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,19 +57,19 @@
     {
       "name": "FUSION meal",
       "days": 67,
-      "dishDays": 654,
+      "dishDays": 655,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-08",
       "diet": {
         "vegan": 153,
         "vegetarian": 271,
         "fish": 11,
-        "meat": 219,
+        "meat": 220,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 654,
+          "n": 655,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
@@ -78,22 +78,22 @@
           "mean": 11.6
         },
         "internal": {
-          "n": 654,
+          "n": 655,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
           "p75": 12.9,
           "max": 15.5,
-          "mean": 9.54
+          "mean": 9.55
         },
         "students": {
-          "n": 654,
+          "n": 655,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
           "p75": 8.9,
           "max": 12.5,
-          "mean": 7.13
+          "mean": 7.14
         }
       }
     },
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 90,
-    "dishDays": 1812,
+    "dishDays": 1813,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-08",
     "diet": {
       "vegan": 273,
       "vegetarian": 747,
       "fish": 44,
-      "meat": 628,
+      "meat": 629,
       "unclassified": 120
     },
     "prices": {
       "external": {
-        "n": 1812,
+        "n": 1813,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.63
       },
       "internal": {
-        "n": 1812,
+        "n": 1813,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.97
       },
       "students": {
-        "n": 1812,
+        "n": 1813,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -36474,6 +36474,53 @@
       }
     },
     {
+      "id": 784,
+      "name": "Turkey Curry",
+      "nameDe": "Truten Curry",
+      "facility": "FUSION meal",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 1,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 14.5,
+          "sd": null,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.9,
+          "sd": null,
+          "min": 12.9,
+          "max": 12.9
+        },
+        "students": {
+          "n": 1,
+          "mean": 10.5,
+          "sd": null,
+          "min": 10.5,
+          "max": 10.5
+        }
+      }
+    },
+    {
       "id": 332,
       "name": "Turkey Cutlet",
       "nameDe": "Truthuhn-Schnitzel",
@@ -47506,7 +47553,7 @@
     {
       "facility": "FUSION meal",
       "line": "WORLD OF ASIA",
-      "dishDays": 80,
+      "dishDays": 81,
       "dishes": [
         {
           "id": 161,
@@ -48181,6 +48228,17 @@
           "lastSeen": "2026-10-09",
           "dates": [
             "2026-10-09"
+          ]
+        },
+        {
+          "id": 784,
+          "name": "Turkey Curry",
+          "nameDe": "Truten Curry",
+          "count": 1,
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "dates": [
+            "2026-12-08"
           ]
         },
         {
