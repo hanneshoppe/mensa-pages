@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-08T04:14:42Z",
+  "dataAsOf": "2026-12-08T06:44:14Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,19 +57,19 @@
     {
       "name": "FUSION meal",
       "days": 67,
-      "dishDays": 652,
+      "dishDays": 653,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-08",
       "diet": {
         "vegan": 152,
-        "vegetarian": 270,
+        "vegetarian": 271,
         "fish": 11,
         "meat": 219,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 652,
+          "n": 653,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
@@ -78,16 +78,16 @@
           "mean": 11.59
         },
         "internal": {
-          "n": 652,
+          "n": 653,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
           "p75": 12.9,
           "max": 15.5,
-          "mean": 9.53
+          "mean": 9.54
         },
         "students": {
-          "n": 652,
+          "n": 653,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 90,
-    "dishDays": 1810,
+    "dishDays": 1811,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-08",
     "diet": {
       "vegan": 272,
-      "vegetarian": 746,
+      "vegetarian": 747,
       "fish": 44,
       "meat": 628,
       "unclassified": 120
     },
     "prices": {
       "external": {
-        "n": 1810,
+        "n": 1811,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.63
       },
       "internal": {
-        "n": 1810,
+        "n": 1811,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.97
       },
       "students": {
-        "n": 1810,
+        "n": 1811,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -33137,6 +33137,53 @@
       }
     },
     {
+      "id": 782,
+      "name": "Spaghetti with Basil-Parmesan Sauce",
+      "nameDe": "Spaghetti - Basilikum-Parmesan Sauce",
+      "facility": "FUSION meal",
+      "diet": "vegetarian",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 1,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 14.5,
+          "sd": null,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 11.5,
+          "sd": null,
+          "min": 11.5,
+          "max": 11.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 7.0,
+          "sd": null,
+          "min": 7.0,
+          "max": 7.0
+        }
+      }
+    },
+    {
       "id": 197,
       "name": "Spaghetti with Lentil Bolognese ",
       "nameDe": "Spaghetti mit Linsen-Bolognese ",
@@ -46671,7 +46718,7 @@
     {
       "facility": "FUSION meal",
       "line": "VEGGIE",
-      "dishDays": 72,
+      "dishDays": 73,
       "dishes": [
         {
           "id": 375,
@@ -47207,6 +47254,17 @@
           "lastSeen": "2026-10-06",
           "dates": [
             "2026-10-06"
+          ]
+        },
+        {
+          "id": 782,
+          "name": "Spaghetti with Basil-Parmesan Sauce",
+          "nameDe": "Spaghetti - Basilikum-Parmesan Sauce",
+          "count": 1,
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-08",
+          "dates": [
+            "2026-12-08"
           ]
         },
         {
