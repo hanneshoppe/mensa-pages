@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-09T10:15:26Z",
+  "dataAsOf": "2026-12-09T10:28:26Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,19 +57,19 @@
     {
       "name": "FUSION meal",
       "days": 68,
-      "dishDays": 665,
+      "dishDays": 666,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-09",
       "diet": {
         "vegan": 157,
-        "vegetarian": 274,
+        "vegetarian": 275,
         "fish": 11,
         "meat": 223,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 665,
+          "n": 666,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
@@ -78,7 +78,7 @@
           "mean": 11.61
         },
         "internal": {
-          "n": 665,
+          "n": 666,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
@@ -87,7 +87,7 @@
           "mean": 9.55
         },
         "students": {
-          "n": 665,
+          "n": 666,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
@@ -144,37 +144,37 @@
   "overall": {
     "name": "all",
     "days": 91,
-    "dishDays": 1836,
+    "dishDays": 1837,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-09",
     "diet": {
       "vegan": 277,
-      "vegetarian": 757,
+      "vegetarian": 758,
       "fish": 45,
       "meat": 636,
       "unclassified": 121
     },
     "prices": {
       "external": {
-        "n": 1836,
+        "n": 1837,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
         "p75": 16.9,
         "max": 19.5,
-        "mean": 14.63
+        "mean": 14.62
       },
       "internal": {
-        "n": 1836,
+        "n": 1837,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
         "p75": 13.9,
         "max": 16.5,
-        "mean": 11.97
+        "mean": 11.96
       },
       "students": {
-        "n": 1836,
+        "n": 1837,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -18418,6 +18418,53 @@
           "sd": null,
           "min": 11.5,
           "max": 11.5
+        }
+      }
+    },
+    {
+      "id": 791,
+      "name": "Chickpea Teriyaki",
+      "nameDe": "Kichererbsen Teriyaki",
+      "facility": "FUSION meal",
+      "diet": "vegetarian",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 1,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 12.5,
+          "sd": null,
+          "min": 12.5,
+          "max": 12.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 10.5,
+          "sd": null,
+          "min": 10.5,
+          "max": 10.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.5,
+          "sd": null,
+          "min": 8.5,
+          "max": 8.5
         }
       }
     },
@@ -48693,7 +48740,7 @@
     {
       "facility": "FUSION meal",
       "line": "WORLD OF ASIA VEGGIE",
-      "dishDays": 77,
+      "dishDays": 78,
       "dishes": [
         {
           "id": 240,
@@ -48964,6 +49011,17 @@
           "lastSeen": "2026-12-04",
           "dates": [
             "2026-12-04"
+          ]
+        },
+        {
+          "id": 791,
+          "name": "Chickpea Teriyaki",
+          "nameDe": "Kichererbsen Teriyaki",
+          "count": 1,
+          "firstSeen": "2026-12-09",
+          "lastSeen": "2026-12-09",
+          "dates": [
+            "2026-12-09"
           ]
         },
         {
