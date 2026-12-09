@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-09T06:41:21Z",
+  "dataAsOf": "2026-12-09T06:57:56Z",
   "priceGroups": [
     "students",
     "internal",
@@ -36096,7 +36096,7 @@
     {
       "id": 789,
       "name": "Tofu Teriyaki",
-      "nameDe": "Tofu Terjaki",
+      "nameDe": "Tofu Teriyaki",
       "facility": "FUSION meal",
       "diet": "vegetarian",
       "dietDays": {
@@ -49332,7 +49332,7 @@
         {
           "id": 789,
           "name": "Tofu Teriyaki",
-          "nameDe": "Tofu Terjaki",
+          "nameDe": "Tofu Teriyaki",
           "count": 1,
           "firstSeen": "2026-12-09",
           "lastSeen": "2026-12-09",
