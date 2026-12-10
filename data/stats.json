@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-10T04:17:56Z",
+  "dataAsOf": "2026-12-10T06:48:01Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,19 +57,19 @@
     {
       "name": "FUSION meal",
       "days": 69,
-      "dishDays": 675,
+      "dishDays": 676,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-10",
       "diet": {
         "vegan": 160,
-        "vegetarian": 278,
+        "vegetarian": 279,
         "fish": 11,
         "meat": 226,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 675,
+          "n": 676,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
@@ -78,7 +78,7 @@
           "mean": 11.61
         },
         "internal": {
-          "n": 675,
+          "n": 676,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
@@ -87,7 +87,7 @@
           "mean": 9.55
         },
         "students": {
-          "n": 675,
+          "n": 676,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 92,
-    "dishDays": 1859,
+    "dishDays": 1860,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-10",
     "diet": {
       "vegan": 281,
-      "vegetarian": 768,
+      "vegetarian": 769,
       "fish": 45,
       "meat": 642,
       "unclassified": 123
     },
     "prices": {
       "external": {
-        "n": 1859,
+        "n": 1860,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.62
       },
       "internal": {
-        "n": 1859,
+        "n": 1860,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.96
       },
       "students": {
-        "n": 1859,
+        "n": 1860,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -40172,6 +40172,53 @@
           "max": 8.5
         }
       }
+    },
+    {
+      "id": 797,
+      "name": "\u00c4lplermakkronen",
+      "nameDe": "\u00c4lplermakkronen",
+      "facility": "FUSION meal",
+      "diet": "vegetarian",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 1,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 14.5,
+          "sd": null,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 11.5,
+          "sd": null,
+          "min": 11.5,
+          "max": 11.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 7.0,
+          "sd": null,
+          "min": 7.0,
+          "max": 7.0
+        }
+      }
     }
   ],
   "lines": [
@@ -47557,7 +47604,7 @@
     {
       "facility": "FUSION meal",
       "line": "VEGGIE",
-      "dishDays": 75,
+      "dishDays": 76,
       "dishes": [
         {
           "id": 375,
@@ -48302,6 +48349,17 @@
           "lastSeen": "2026-10-01",
           "dates": [
             "2026-10-01"
+          ]
+        },
+        {
+          "id": 797,
+          "name": "\u00c4lplermakkronen",
+          "nameDe": "\u00c4lplermakkronen",
+          "count": 1,
+          "firstSeen": "2026-12-10",
+          "lastSeen": "2026-12-10",
+          "dates": [
+            "2026-12-10"
           ]
         }
       ]
