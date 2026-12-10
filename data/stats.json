@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-10T06:48:01Z",
+  "dataAsOf": "2026-12-10T07:01:07Z",
   "priceGroups": [
     "students",
     "internal",
@@ -2629,7 +2629,7 @@
     {
       "id": 240,
       "name": "Fried Noodles & Spring Rolls",
-      "nameDe": "Fried Noodles & Spring Rolls",
+      "nameDe": "Fried Noodles & Spring Roll",
       "facility": "FUSION meal",
       "diet": "vegetarian",
       "dietDays": {
@@ -49142,7 +49142,7 @@
         {
           "id": 240,
           "name": "Fried Noodles & Spring Rolls",
-          "nameDe": "Fried Noodles & Spring Rolls",
+          "nameDe": "Fried Noodles & Spring Roll",
           "count": 5,
           "firstSeen": "2026-09-17",
           "lastSeen": "2026-12-10",
