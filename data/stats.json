@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-11T04:10:54Z",
+  "dataAsOf": "2026-12-11T07:00:28Z",
   "priceGroups": [
     "students",
     "internal",
@@ -14120,7 +14120,7 @@
     {
       "id": 799,
       "name": "Beef Burrito",
-      "nameDe": "Beef-Buritto",
+      "nameDe": "Beef-Burrito",
       "facility": "FUSION meal",
       "diet": "meat",
       "dietDays": {
@@ -38184,7 +38184,7 @@
     {
       "id": 802,
       "name": "Vegan Crispy",
-      "nameDe": "Vegan Crispy",
+      "nameDe": "Vegan Knusperli",
       "facility": "FUSION meal",
       "diet": "vegan",
       "dietDays": {
@@ -46657,7 +46657,7 @@
         {
           "id": 799,
           "name": "Beef Burrito",
-          "nameDe": "Beef-Buritto",
+          "nameDe": "Beef-Burrito",
           "count": 1,
           "firstSeen": "2026-12-11",
           "lastSeen": "2026-12-11",
@@ -47982,7 +47982,7 @@
         {
           "id": 802,
           "name": "Vegan Crispy",
-          "nameDe": "Vegan Crispy",
+          "nameDe": "Vegan Knusperli",
           "count": 1,
           "firstSeen": "2026-12-11",
           "lastSeen": "2026-12-11",
