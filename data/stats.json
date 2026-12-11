@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-11T07:00:28Z",
+  "dataAsOf": "2026-12-11T07:30:32Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,19 +57,19 @@
     {
       "name": "FUSION meal",
       "days": 70,
-      "dishDays": 685,
+      "dishDays": 686,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-11",
       "diet": {
         "vegan": 163,
-        "vegetarian": 282,
+        "vegetarian": 283,
         "fish": 11,
         "meat": 229,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 685,
+          "n": 686,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
@@ -78,7 +78,7 @@
           "mean": 11.61
         },
         "internal": {
-          "n": 685,
+          "n": 686,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
@@ -87,13 +87,13 @@
           "mean": 9.55
         },
         "students": {
-          "n": 685,
+          "n": 686,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
           "p75": 8.9,
           "max": 12.5,
-          "mean": 7.13
+          "mean": 7.14
         }
       }
     },
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 93,
-    "dishDays": 1881,
+    "dishDays": 1882,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-11",
     "diet": {
       "vegan": 285,
-      "vegetarian": 777,
+      "vegetarian": 778,
       "fish": 46,
       "meat": 648,
       "unclassified": 125
     },
     "prices": {
       "external": {
-        "n": 1881,
+        "n": 1882,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.61
       },
       "internal": {
-        "n": 1881,
+        "n": 1882,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.96
       },
       "students": {
-        "n": 1881,
+        "n": 1882,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -12584,6 +12584,53 @@
       "lastSeen": "2026-10-05",
       "dates": [
         "2026-10-05"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 12.5,
+          "sd": null,
+          "min": 12.5,
+          "max": 12.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 10.5,
+          "sd": null,
+          "min": 10.5,
+          "max": 10.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.5,
+          "sd": null,
+          "min": 8.5,
+          "max": 8.5
+        }
+      }
+    },
+    {
+      "id": 806,
+      "name": "Aloo-Gobi",
+      "nameDe": "Aloo-Gobi",
+      "facility": "FUSION meal",
+      "diet": "vegetarian",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 1,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "dates": [
+        "2026-12-11"
       ],
       "gapsWeekdays": [],
       "meanGapWeekdays": null,
@@ -49627,7 +49674,7 @@
     {
       "facility": "FUSION meal",
       "line": "WORLD OF ASIA VEGGIE",
-      "dishDays": 80,
+      "dishDays": 81,
       "dishes": [
         {
           "id": 240,
@@ -49822,6 +49869,17 @@
           "lastSeen": "2026-10-05",
           "dates": [
             "2026-10-05"
+          ]
+        },
+        {
+          "id": 806,
+          "name": "Aloo-Gobi",
+          "nameDe": "Aloo-Gobi",
+          "count": 1,
+          "firstSeen": "2026-12-11",
+          "lastSeen": "2026-12-11",
+          "dates": [
+            "2026-12-11"
           ]
         },
         {
