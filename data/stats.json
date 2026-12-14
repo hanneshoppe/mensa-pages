@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-11T12:38:43Z",
+  "dataAsOf": "2026-12-14T04:12:25Z",
   "priceGroups": [
     "students",
     "internal",
@@ -7,26 +7,26 @@
   ],
   "dateRange": {
     "from": "2026-08-05",
-    "to": "2026-12-11",
-    "days": 93
+    "to": "2026-12-14",
+    "days": 94
   },
   "facilities": [
     {
       "name": "food market",
-      "days": 93,
-      "dishDays": 756,
+      "days": 94,
+      "dishDays": 764,
       "firstSeen": "2026-08-05",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "diet": {
-        "vegan": 122,
-        "vegetarian": 181,
-        "fish": 35,
-        "meat": 293,
-        "unclassified": 125
+        "vegan": 123,
+        "vegetarian": 183,
+        "fish": 36,
+        "meat": 296,
+        "unclassified": 126
       },
       "prices": {
         "external": {
-          "n": 756,
+          "n": 764,
           "min": 7.5,
           "p25": 14.5,
           "median": 15.5,
@@ -35,7 +35,7 @@
           "mean": 15.91
         },
         "internal": {
-          "n": 756,
+          "n": 764,
           "min": 7.5,
           "p25": 11.5,
           "median": 12.5,
@@ -44,7 +44,7 @@
           "mean": 12.91
         },
         "students": {
-          "n": 756,
+          "n": 764,
           "min": 5.0,
           "p25": 7.0,
           "median": 8.5,
@@ -56,63 +56,63 @@
     },
     {
       "name": "FUSION meal",
-      "days": 70,
-      "dishDays": 686,
+      "days": 71,
+      "dishDays": 695,
       "firstSeen": "2026-09-07",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "diet": {
-        "vegan": 163,
-        "vegetarian": 283,
-        "fish": 11,
-        "meat": 229,
+        "vegan": 165,
+        "vegetarian": 287,
+        "fish": 12,
+        "meat": 231,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 686,
+          "n": 695,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
           "p75": 15.5,
           "max": 18.5,
-          "mean": 11.61
+          "mean": 11.6
         },
         "internal": {
-          "n": 686,
+          "n": 695,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
           "p75": 12.9,
           "max": 15.5,
-          "mean": 9.55
+          "mean": 9.54
         },
         "students": {
-          "n": 686,
+          "n": 695,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
           "p75": 8.9,
           "max": 12.5,
-          "mean": 7.14
+          "mean": 7.13
         }
       }
     },
     {
       "name": "Mendokoro",
-      "days": 88,
-      "dishDays": 440,
+      "days": 89,
+      "dishDays": 445,
       "firstSeen": "2026-08-05",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "diet": {
         "vegan": 0,
-        "vegetarian": 314,
+        "vegetarian": 318,
         "fish": 0,
-        "meat": 126,
+        "meat": 127,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 440,
+          "n": 445,
           "min": 15.5,
           "p25": 15.5,
           "median": 17.5,
@@ -121,7 +121,7 @@
           "mean": 17.07
         },
         "internal": {
-          "n": 440,
+          "n": 445,
           "min": 12.5,
           "p25": 12.5,
           "median": 14.5,
@@ -130,7 +130,7 @@
           "mean": 14.07
         },
         "students": {
-          "n": 440,
+          "n": 445,
           "min": 10.5,
           "p25": 10.5,
           "median": 12.5,
@@ -143,20 +143,20 @@
   ],
   "overall": {
     "name": "all",
-    "days": 93,
-    "dishDays": 1882,
+    "days": 94,
+    "dishDays": 1904,
     "firstSeen": "2026-08-05",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-14",
     "diet": {
-      "vegan": 285,
-      "vegetarian": 778,
-      "fish": 46,
-      "meat": 648,
-      "unclassified": 125
+      "vegan": 288,
+      "vegetarian": 788,
+      "fish": 48,
+      "meat": 654,
+      "unclassified": 126
     },
     "prices": {
       "external": {
-        "n": 1882,
+        "n": 1904,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,16 +165,16 @@
         "mean": 14.61
       },
       "internal": {
-        "n": 1882,
+        "n": 1904,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
         "p75": 13.9,
         "max": 16.5,
-        "mean": 11.96
+        "mean": 11.95
       },
       "students": {
-        "n": 1882,
+        "n": 1904,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -196,11 +196,11 @@
         "vegetarian": 0,
         "fish": 0,
         "meat": 0,
-        "unclassified": 83
+        "unclassified": 84
       },
-      "count": 93,
+      "count": 94,
       "firstSeen": "2026-08-05",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-08-05",
         "2026-08-06",
@@ -294,9 +294,11 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
+        1,
         1,
         1,
         1,
@@ -393,28 +395,28 @@
       "meanGapWeekdays": 1.0,
       "sdGapWeekdays": 0.0,
       "prediction": {
-        "nextDate": "2026-12-14",
+        "nextDate": "2026-12-15",
         "sigmaWeekdays": 0.0,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-14"
+        "earliest": "2026-12-15",
+        "latest": "2026-12-15"
       },
       "prices": {
         "external": {
-          "n": 93,
+          "n": 94,
           "mean": 16.9,
           "sd": 0.0,
           "min": 16.9,
           "max": 16.9
         },
         "internal": {
-          "n": 93,
+          "n": 94,
           "mean": 13.9,
           "sd": 0.0,
           "min": 13.9,
           "max": 13.9
         },
         "students": {
-          "n": 93,
+          "n": 94,
           "mean": 9.9,
           "sd": 0.0,
           "min": 9.9,
@@ -432,12 +434,12 @@
         "vegan": 0,
         "vegetarian": 0,
         "fish": 0,
-        "meat": 88,
+        "meat": 89,
         "unclassified": 0
       },
-      "count": 88,
+      "count": 89,
       "firstSeen": "2026-08-05",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-08-05",
         "2026-08-06",
@@ -526,7 +528,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
         1,
@@ -615,33 +618,34 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "meanGapWeekdays": 1.06,
-      "sdGapWeekdays": 0.54,
+      "sdGapWeekdays": 0.53,
       "prediction": {
-        "nextDate": "2026-12-14",
-        "sigmaWeekdays": 0.54,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-15"
+        "nextDate": "2026-12-15",
+        "sigmaWeekdays": 0.53,
+        "earliest": "2026-12-15",
+        "latest": "2026-12-16"
       },
       "prices": {
         "external": {
-          "n": 88,
+          "n": 89,
           "mean": 18.8,
           "sd": 0.0,
           "min": 18.8,
           "max": 18.8
         },
         "internal": {
-          "n": 88,
+          "n": 89,
           "mean": 15.8,
           "sd": 0.0,
           "min": 15.8,
           "max": 15.8
         },
         "students": {
-          "n": 88,
+          "n": 89,
           "mean": 13.8,
           "sd": 0.0,
           "min": 13.8,
@@ -657,14 +661,14 @@
       "diet": "vegetarian",
       "dietDays": {
         "vegan": 0,
-        "vegetarian": 88,
+        "vegetarian": 89,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 88,
+      "count": 89,
       "firstSeen": "2026-08-05",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-08-05",
         "2026-08-06",
@@ -753,7 +757,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
         1,
@@ -842,33 +847,34 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "meanGapWeekdays": 1.06,
-      "sdGapWeekdays": 0.54,
+      "sdGapWeekdays": 0.53,
       "prediction": {
-        "nextDate": "2026-12-14",
-        "sigmaWeekdays": 0.54,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-15"
+        "nextDate": "2026-12-15",
+        "sigmaWeekdays": 0.53,
+        "earliest": "2026-12-15",
+        "latest": "2026-12-16"
       },
       "prices": {
         "external": {
-          "n": 88,
+          "n": 89,
           "mean": 15.5,
           "sd": 0.0,
           "min": 15.5,
           "max": 15.5
         },
         "internal": {
-          "n": 88,
+          "n": 89,
           "mean": 12.5,
           "sd": 0.0,
           "min": 12.5,
           "max": 12.5
         },
         "students": {
-          "n": 88,
+          "n": 89,
           "mean": 10.5,
           "sd": 0.0,
           "min": 10.5,
@@ -884,14 +890,14 @@
       "diet": "vegetarian",
       "dietDays": {
         "vegan": 0,
-        "vegetarian": 88,
+        "vegetarian": 89,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 88,
+      "count": 89,
       "firstSeen": "2026-08-05",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-08-05",
         "2026-08-06",
@@ -980,7 +986,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
         1,
@@ -1069,33 +1076,34 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "meanGapWeekdays": 1.06,
-      "sdGapWeekdays": 0.54,
+      "sdGapWeekdays": 0.53,
       "prediction": {
-        "nextDate": "2026-12-14",
-        "sigmaWeekdays": 0.54,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-15"
+        "nextDate": "2026-12-15",
+        "sigmaWeekdays": 0.53,
+        "earliest": "2026-12-15",
+        "latest": "2026-12-16"
       },
       "prices": {
         "external": {
-          "n": 88,
+          "n": 89,
           "mean": 15.5,
           "sd": 0.0,
           "min": 15.5,
           "max": 15.5
         },
         "internal": {
-          "n": 88,
+          "n": 89,
           "mean": 12.5,
           "sd": 0.0,
           "min": 12.5,
           "max": 12.5
         },
         "students": {
-          "n": 88,
+          "n": 89,
           "mean": 10.5,
           "sd": 0.0,
           "min": 10.5,
@@ -1111,14 +1119,14 @@
       "diet": "vegetarian",
       "dietDays": {
         "vegan": 0,
-        "vegetarian": 87,
+        "vegetarian": 88,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 87,
+      "count": 88,
       "firstSeen": "2026-08-05",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-08-05",
         "2026-08-06",
@@ -1206,7 +1214,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
         1,
@@ -1294,33 +1303,34 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "meanGapWeekdays": 1.07,
       "sdGapWeekdays": 0.55,
       "prediction": {
-        "nextDate": "2026-12-14",
+        "nextDate": "2026-12-15",
         "sigmaWeekdays": 0.55,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-15"
+        "earliest": "2026-12-15",
+        "latest": "2026-12-16"
       },
       "prices": {
         "external": {
-          "n": 87,
+          "n": 88,
           "mean": 14.5,
           "sd": 0.0,
           "min": 14.5,
           "max": 14.5
         },
         "internal": {
-          "n": 87,
+          "n": 88,
           "mean": 11.5,
           "sd": 0.0,
           "min": 11.5,
           "max": 11.5
         },
         "students": {
-          "n": 87,
+          "n": 88,
           "mean": 7.0,
           "sd": 0.0,
           "min": 7.0,
@@ -1336,14 +1346,14 @@
       "diet": "vegetarian",
       "dietDays": {
         "vegan": 10,
-        "vegetarian": 60,
+        "vegetarian": 61,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 70,
+      "count": 71,
       "firstSeen": "2026-09-07",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-09-07",
         "2026-09-08",
@@ -1414,9 +1424,11 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
+        1,
         1,
         1,
         1,
@@ -1490,28 +1502,28 @@
       "meanGapWeekdays": 1.0,
       "sdGapWeekdays": 0.0,
       "prediction": {
-        "nextDate": "2026-12-14",
+        "nextDate": "2026-12-15",
         "sigmaWeekdays": 0.0,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-14"
+        "earliest": "2026-12-15",
+        "latest": "2026-12-15"
       },
       "prices": {
         "external": {
-          "n": 70,
+          "n": 71,
           "mean": 3.4,
           "sd": 0.0,
           "min": 3.4,
           "max": 3.4
         },
         "internal": {
-          "n": 70,
+          "n": 71,
           "mean": 2.9,
           "sd": 0.0,
           "min": 2.9,
           "max": 2.9
         },
         "students": {
-          "n": 70,
+          "n": 71,
           "mean": 2.5,
           "sd": 0.0,
           "min": 2.5,
@@ -1524,17 +1536,17 @@
       "name": "Protein Buffet",
       "nameDe": "Protein Buffet",
       "facility": "FUSION meal",
-      "diet": "vegan",
+      "diet": "vegetarian",
       "dietDays": {
         "vegan": 25,
-        "vegetarian": 45,
+        "vegetarian": 46,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 70,
+      "count": 71,
       "firstSeen": "2026-09-07",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-09-07",
         "2026-09-08",
@@ -1605,9 +1617,11 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
+        1,
         1,
         1,
         1,
@@ -1681,28 +1695,28 @@
       "meanGapWeekdays": 1.0,
       "sdGapWeekdays": 0.0,
       "prediction": {
-        "nextDate": "2026-12-14",
+        "nextDate": "2026-12-15",
         "sigmaWeekdays": 0.0,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-14"
+        "earliest": "2026-12-15",
+        "latest": "2026-12-15"
       },
       "prices": {
         "external": {
-          "n": 70,
+          "n": 71,
           "mean": 3.4,
           "sd": 0.0,
           "min": 3.4,
           "max": 3.4
         },
         "internal": {
-          "n": 70,
+          "n": 71,
           "mean": 2.9,
           "sd": 0.0,
           "min": 2.9,
           "max": 2.9
         },
         "students": {
-          "n": 70,
+          "n": 71,
           "mean": 2.5,
           "sd": 0.0,
           "min": 2.5,
@@ -1717,15 +1731,15 @@
       "facility": "FUSION meal",
       "diet": "vegan",
       "dietDays": {
-        "vegan": 50,
+        "vegan": 51,
         "vegetarian": 20,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 70,
+      "count": 71,
       "firstSeen": "2026-09-07",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-09-07",
         "2026-09-08",
@@ -1796,9 +1810,11 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
+        1,
         1,
         1,
         1,
@@ -1872,28 +1888,28 @@
       "meanGapWeekdays": 1.0,
       "sdGapWeekdays": 0.0,
       "prediction": {
-        "nextDate": "2026-12-14",
+        "nextDate": "2026-12-15",
         "sigmaWeekdays": 0.0,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-14"
+        "earliest": "2026-12-15",
+        "latest": "2026-12-15"
       },
       "prices": {
         "external": {
-          "n": 70,
+          "n": 71,
           "mean": 3.4,
           "sd": 0.0,
           "min": 3.4,
           "max": 3.4
         },
         "internal": {
-          "n": 70,
+          "n": 71,
           "mean": 2.9,
           "sd": 0.0,
           "min": 2.9,
           "max": 2.9
         },
         "students": {
-          "n": 70,
+          "n": 71,
           "mean": 2.5,
           "sd": 0.0,
           "min": 2.5,
@@ -1909,14 +1925,14 @@
       "diet": "vegetarian",
       "dietDays": {
         "vegan": 0,
-        "vegetarian": 70,
+        "vegetarian": 71,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 70,
+      "count": 71,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-08-31",
         "2026-09-01",
@@ -1987,7 +2003,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
         1,
@@ -2058,33 +2075,34 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "meanGapWeekdays": 1.07,
       "sdGapWeekdays": 0.6,
       "prediction": {
-        "nextDate": "2026-12-14",
+        "nextDate": "2026-12-15",
         "sigmaWeekdays": 0.6,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-15"
+        "earliest": "2026-12-15",
+        "latest": "2026-12-16"
       },
       "prices": {
         "external": {
-          "n": 70,
+          "n": 71,
           "mean": 17.5,
           "sd": 0.0,
           "min": 17.5,
           "max": 17.5
         },
         "internal": {
-          "n": 70,
+          "n": 71,
           "mean": 14.5,
           "sd": 0.0,
           "min": 14.5,
           "max": 14.5
         },
         "students": {
-          "n": 70,
+          "n": 71,
           "mean": 12.5,
           "sd": 0.0,
           "min": 12.5,
@@ -2100,14 +2118,14 @@
       "diet": "vegetarian",
       "dietDays": {
         "vegan": 0,
-        "vegetarian": 50,
+        "vegetarian": 51,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 50,
+      "count": 51,
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
       "dates": [
         "2026-09-28",
         "2026-09-29",
@@ -2158,7 +2176,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "gapsWeekdays": [
         1,
@@ -2209,33 +2228,34 @@
         1,
         1,
         1,
+        1,
         1
       ],
       "meanGapWeekdays": 1.1,
       "sdGapWeekdays": 0.71,
       "prediction": {
-        "nextDate": "2026-12-14",
+        "nextDate": "2026-12-15",
         "sigmaWeekdays": 0.71,
-        "earliest": "2026-12-14",
-        "latest": "2026-12-15"
+        "earliest": "2026-12-15",
+        "latest": "2026-12-16"
       },
       "prices": {
         "external": {
-          "n": 50,
+          "n": 51,
           "mean": 17.5,
           "sd": 0.0,
           "min": 17.5,
           "max": 17.5
         },
         "internal": {
-          "n": 50,
+          "n": 51,
           "mean": 14.5,
           "sd": 0.0,
           "min": 14.5,
           "max": 14.5
         },
         "students": {
-          "n": 50,
+          "n": 51,
           "mean": 12.5,
           "sd": 0.0,
           "min": 12.5,
@@ -2765,6 +2785,67 @@
           "sd": 0.82,
           "min": 7.0,
           "max": 8.5
+        }
+      }
+    },
+    {
+      "id": 325,
+      "name": "Prosciutto and Salami Pizza",
+      "nameDe": "Pizza Prosciutto e Salami",
+      "facility": "food market",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 5,
+        "unclassified": 0
+      },
+      "count": 5,
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-09-28",
+        "2026-09-29",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [
+        1,
+        29,
+        1,
+        24
+      ],
+      "meanGapWeekdays": 13.75,
+      "sdGapWeekdays": 14.86,
+      "prediction": {
+        "nextDate": "2027-01-01",
+        "sigmaWeekdays": 14.86,
+        "earliest": "2026-12-15",
+        "latest": "2027-01-22"
+      },
+      "prices": {
+        "external": {
+          "n": 5,
+          "mean": 17.5,
+          "sd": 0.0,
+          "min": 17.5,
+          "max": 17.5
+        },
+        "internal": {
+          "n": 5,
+          "mean": 14.5,
+          "sd": 0.0,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "students": {
+          "n": 5,
+          "mean": 11.5,
+          "sd": 0.0,
+          "min": 11.5,
+          "max": 11.5
         }
       }
     },
@@ -3416,65 +3497,6 @@
           "sd": 0.0,
           "min": 10.5,
           "max": 10.5
-        }
-      }
-    },
-    {
-      "id": 325,
-      "name": "Prosciutto and Salami Pizza",
-      "nameDe": "Pizza Prosciutto Salami",
-      "facility": "food market",
-      "diet": "meat",
-      "dietDays": {
-        "vegan": 0,
-        "vegetarian": 0,
-        "fish": 0,
-        "meat": 4,
-        "unclassified": 0
-      },
-      "count": 4,
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-10",
-      "dates": [
-        "2026-09-28",
-        "2026-09-29",
-        "2026-11-09",
-        "2026-11-10"
-      ],
-      "gapsWeekdays": [
-        1,
-        29,
-        1
-      ],
-      "meanGapWeekdays": 10.33,
-      "sdGapWeekdays": 16.17,
-      "prediction": {
-        "nextDate": "2026-11-24",
-        "sigmaWeekdays": 16.17,
-        "earliest": "2026-11-11",
-        "latest": "2026-12-16"
-      },
-      "prices": {
-        "external": {
-          "n": 4,
-          "mean": 17.5,
-          "sd": 0.0,
-          "min": 17.5,
-          "max": 17.5
-        },
-        "internal": {
-          "n": 4,
-          "mean": 14.5,
-          "sd": 0.0,
-          "min": 14.5,
-          "max": 14.5
-        },
-        "students": {
-          "n": 4,
-          "mean": 11.5,
-          "sd": 0.0,
-          "min": 11.5,
-          "max": 11.5
         }
       }
     },
@@ -5882,6 +5904,56 @@
       }
     },
     {
+      "id": 289,
+      "name": "Cevapcici ",
+      "nameDe": "Cevapcici ",
+      "facility": "FUSION meal",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 2,
+        "unclassified": 0
+      },
+      "count": 2,
+      "firstSeen": "2026-09-24",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-09-24",
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [
+        57
+      ],
+      "meanGapWeekdays": 57.0,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 2,
+          "mean": 15.5,
+          "sd": 0.0,
+          "min": 15.5,
+          "max": 15.5
+        },
+        "internal": {
+          "n": 2,
+          "mean": 12.5,
+          "sd": 0.0,
+          "min": 12.5,
+          "max": 12.5
+        },
+        "students": {
+          "n": 2,
+          "mean": 8.5,
+          "sd": 0.0,
+          "min": 8.5,
+          "max": 8.5
+        }
+      }
+    },
+    {
       "id": 255,
       "name": "Chana Masala",
       "nameDe": "Chana Masala",
@@ -5905,6 +5977,56 @@
         34
       ],
       "meanGapWeekdays": 34.0,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 2,
+          "mean": 12.5,
+          "sd": 0.0,
+          "min": 12.5,
+          "max": 12.5
+        },
+        "internal": {
+          "n": 2,
+          "mean": 10.5,
+          "sd": 0.0,
+          "min": 10.5,
+          "max": 10.5
+        },
+        "students": {
+          "n": 2,
+          "mean": 8.5,
+          "sd": 0.0,
+          "min": 8.5,
+          "max": 8.5
+        }
+      }
+    },
+    {
+      "id": 677,
+      "name": "Chana Masala ",
+      "nameDe": "Chana Masala ",
+      "facility": "FUSION meal",
+      "diet": "vegetarian",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 2,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 2,
+      "firstSeen": "2026-11-20",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-11-20",
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [
+        16
+      ],
+      "meanGapWeekdays": 16.0,
       "sdGapWeekdays": null,
       "prediction": null,
       "prices": {
@@ -6932,6 +7054,56 @@
       }
     },
     {
+      "id": 321,
+      "name": "Crispy Spicy Pork",
+      "nameDe": "Crispy Spicy Pork",
+      "facility": "food market",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 2,
+        "unclassified": 0
+      },
+      "count": 2,
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-09-28",
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [
+        55
+      ],
+      "meanGapWeekdays": 55.0,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 2,
+          "mean": 18.5,
+          "sd": 0.0,
+          "min": 18.5,
+          "max": 18.5
+        },
+        "internal": {
+          "n": 2,
+          "mean": 15.5,
+          "sd": 0.0,
+          "min": 15.5,
+          "max": 15.5
+        },
+        "students": {
+          "n": 2,
+          "mean": 12.5,
+          "sd": 0.0,
+          "min": 12.5,
+          "max": 12.5
+        }
+      }
+    },
+    {
       "id": 146,
       "name": "Dal Makhani",
       "nameDe": "Dal Makhani",
@@ -7878,6 +8050,56 @@
           "sd": 0.0,
           "min": 7.0,
           "max": 7.0
+        }
+      }
+    },
+    {
+      "id": 323,
+      "name": "Gnocchetti with Tuna",
+      "nameDe": "Gnocchetti al tonno",
+      "facility": "food market",
+      "diet": "fish",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 2,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 2,
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-09-28",
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [
+        55
+      ],
+      "meanGapWeekdays": 55.0,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 2,
+          "mean": 15.5,
+          "sd": 0.0,
+          "min": 15.5,
+          "max": 15.5
+        },
+        "internal": {
+          "n": 2,
+          "mean": 12.5,
+          "sd": 0.0,
+          "min": 12.5,
+          "max": 12.5
+        },
+        "students": {
+          "n": 2,
+          "mean": 8.5,
+          "sd": 0.0,
+          "min": 8.5,
+          "max": 8.5
         }
       }
     },
@@ -10182,6 +10404,56 @@
       }
     },
     {
+      "id": 713,
+      "name": "Planted Hacksteak",
+      "nameDe": "Planted-Hacksteak",
+      "facility": "FUSION meal",
+      "diet": "vegan",
+      "dietDays": {
+        "vegan": 2,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 2,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-11-26",
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [
+        12
+      ],
+      "meanGapWeekdays": 12.0,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 2,
+          "mean": 16.9,
+          "sd": 0.0,
+          "min": 16.9,
+          "max": 16.9
+        },
+        "internal": {
+          "n": 2,
+          "mean": 12.9,
+          "sd": 0.0,
+          "min": 12.9,
+          "max": 12.9
+        },
+        "students": {
+          "n": 2,
+          "mean": 8.9,
+          "sd": 0.0,
+          "min": 8.9,
+          "max": 8.9
+        }
+      }
+    },
+    {
       "id": 67,
       "name": "Pulled Pork Burger",
       "nameDe": "Pulled Pork Burger",
@@ -10728,6 +11000,56 @@
           "sd": 0.0,
           "min": 7.0,
           "max": 7.0
+        }
+      }
+    },
+    {
+      "id": 326,
+      "name": "Shirataki Noodless",
+      "nameDe": "Shirataki Noodless",
+      "facility": "food market",
+      "diet": "vegan",
+      "dietDays": {
+        "vegan": 2,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 2,
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-09-28",
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [
+        55
+      ],
+      "meanGapWeekdays": 55.0,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 2,
+          "mean": 16.5,
+          "sd": 0.0,
+          "min": 16.5,
+          "max": 16.5
+        },
+        "internal": {
+          "n": 2,
+          "mean": 13.5,
+          "sd": 0.0,
+          "min": 13.5,
+          "max": 13.5
+        },
+        "students": {
+          "n": 2,
+          "mean": 9.5,
+          "sd": 0.0,
+          "min": 9.5,
+          "max": 9.5
         }
       }
     },
@@ -16938,100 +17260,6 @@
       }
     },
     {
-      "id": 289,
-      "name": "Cevapcici ",
-      "nameDe": "Cevapcici ",
-      "facility": "FUSION meal",
-      "diet": "meat",
-      "dietDays": {
-        "vegan": 0,
-        "vegetarian": 0,
-        "fish": 0,
-        "meat": 1,
-        "unclassified": 0
-      },
-      "count": 1,
-      "firstSeen": "2026-09-24",
-      "lastSeen": "2026-09-24",
-      "dates": [
-        "2026-09-24"
-      ],
-      "gapsWeekdays": [],
-      "meanGapWeekdays": null,
-      "sdGapWeekdays": null,
-      "prediction": null,
-      "prices": {
-        "external": {
-          "n": 1,
-          "mean": 15.5,
-          "sd": null,
-          "min": 15.5,
-          "max": 15.5
-        },
-        "internal": {
-          "n": 1,
-          "mean": 12.5,
-          "sd": null,
-          "min": 12.5,
-          "max": 12.5
-        },
-        "students": {
-          "n": 1,
-          "mean": 8.5,
-          "sd": null,
-          "min": 8.5,
-          "max": 8.5
-        }
-      }
-    },
-    {
-      "id": 677,
-      "name": "Chana Masala ",
-      "nameDe": "Chana Masala ",
-      "facility": "FUSION meal",
-      "diet": "vegetarian",
-      "dietDays": {
-        "vegan": 0,
-        "vegetarian": 1,
-        "fish": 0,
-        "meat": 0,
-        "unclassified": 0
-      },
-      "count": 1,
-      "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-20",
-      "dates": [
-        "2026-11-20"
-      ],
-      "gapsWeekdays": [],
-      "meanGapWeekdays": null,
-      "sdGapWeekdays": null,
-      "prediction": null,
-      "prices": {
-        "external": {
-          "n": 1,
-          "mean": 12.5,
-          "sd": null,
-          "min": 12.5,
-          "max": 12.5
-        },
-        "internal": {
-          "n": 1,
-          "mean": 10.5,
-          "sd": null,
-          "min": 10.5,
-          "max": 10.5
-        },
-        "students": {
-          "n": 1,
-          "mean": 8.5,
-          "sd": null,
-          "min": 8.5,
-          "max": 8.5
-        }
-      }
-    },
-    {
       "id": 682,
       "name": "Chana Masala (Spicy)",
       "nameDe": "Chana Masala (Spicy)",
@@ -17921,6 +18149,53 @@
           "sd": null,
           "min": 11.5,
           "max": 11.5
+        }
+      }
+    },
+    {
+      "id": 810,
+      "name": "Chicken Drumsticks with Za'atar",
+      "nameDe": "Zaatar Pouletschenkel",
+      "facility": "food market",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 1,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 15.5,
+          "sd": null,
+          "min": 15.5,
+          "max": 15.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.5,
+          "sd": null,
+          "min": 12.5,
+          "max": 12.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.5,
+          "sd": null,
+          "min": 8.5,
+          "max": 8.5
         }
       }
     },
@@ -20228,53 +20503,6 @@
       }
     },
     {
-      "id": 321,
-      "name": "Crispy Spicy Pork",
-      "nameDe": "Crispy Spicy Pork",
-      "facility": "food market",
-      "diet": "meat",
-      "dietDays": {
-        "vegan": 0,
-        "vegetarian": 0,
-        "fish": 0,
-        "meat": 1,
-        "unclassified": 0
-      },
-      "count": 1,
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-09-28",
-      "dates": [
-        "2026-09-28"
-      ],
-      "gapsWeekdays": [],
-      "meanGapWeekdays": null,
-      "sdGapWeekdays": null,
-      "prediction": null,
-      "prices": {
-        "external": {
-          "n": 1,
-          "mean": 18.5,
-          "sd": null,
-          "min": 18.5,
-          "max": 18.5
-        },
-        "internal": {
-          "n": 1,
-          "mean": 15.5,
-          "sd": null,
-          "min": 15.5,
-          "max": 15.5
-        },
-        "students": {
-          "n": 1,
-          "mean": 12.5,
-          "sd": null,
-          "min": 12.5,
-          "max": 12.5
-        }
-      }
-    },
-    {
       "id": 668,
       "name": "Crispy Tender Burger",
       "nameDe": "Crispy Tender Burger",
@@ -21044,6 +21272,53 @@
       "lastSeen": "2026-10-14",
       "dates": [
         "2026-10-14"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 14.5,
+          "sd": null,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 11.5,
+          "sd": null,
+          "min": 11.5,
+          "max": 11.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 7.0,
+          "sd": null,
+          "min": 7.0,
+          "max": 7.0
+        }
+      }
+    },
+    {
+      "id": 811,
+      "name": "Eggplant Gratin",
+      "nameDe": "Melanzane gratinate",
+      "facility": "food market",
+      "diet": "vegetarian",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 1,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-12-14"
       ],
       "gapsWeekdays": [],
       "meanGapWeekdays": null,
@@ -22971,53 +23246,6 @@
       "lastSeen": "2026-09-02",
       "dates": [
         "2026-09-02"
-      ],
-      "gapsWeekdays": [],
-      "meanGapWeekdays": null,
-      "sdGapWeekdays": null,
-      "prediction": null,
-      "prices": {
-        "external": {
-          "n": 1,
-          "mean": 15.5,
-          "sd": null,
-          "min": 15.5,
-          "max": 15.5
-        },
-        "internal": {
-          "n": 1,
-          "mean": 12.5,
-          "sd": null,
-          "min": 12.5,
-          "max": 12.5
-        },
-        "students": {
-          "n": 1,
-          "mean": 8.5,
-          "sd": null,
-          "min": 8.5,
-          "max": 8.5
-        }
-      }
-    },
-    {
-      "id": 323,
-      "name": "Gnocchetti with Tuna",
-      "nameDe": "Gnocchetti al tonno",
-      "facility": "food market",
-      "diet": "fish",
-      "dietDays": {
-        "vegan": 0,
-        "vegetarian": 0,
-        "fish": 1,
-        "meat": 0,
-        "unclassified": 0
-      },
-      "count": 1,
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-09-28",
-      "dates": [
-        "2026-09-28"
       ],
       "gapsWeekdays": [],
       "meanGapWeekdays": null,
@@ -26052,6 +26280,53 @@
           "sd": null,
           "min": 8.5,
           "max": 8.5
+        }
+      }
+    },
+    {
+      "id": 807,
+      "name": "Linguine & Mushroom Stroganoff",
+      "nameDe": "Linguine & Pilz-Stroganoff",
+      "facility": "FUSION meal",
+      "diet": "vegetarian",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 1,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 14.5,
+          "sd": null,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 11.5,
+          "sd": null,
+          "min": 11.5,
+          "max": 11.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 7.0,
+          "sd": null,
+          "min": 7.0,
+          "max": 7.0
         }
       }
     },
@@ -29722,53 +29997,6 @@
       }
     },
     {
-      "id": 713,
-      "name": "Planted Hacksteak",
-      "nameDe": "Planted Hacksteak",
-      "facility": "FUSION meal",
-      "diet": "vegan",
-      "dietDays": {
-        "vegan": 1,
-        "vegetarian": 0,
-        "fish": 0,
-        "meat": 0,
-        "unclassified": 0
-      },
-      "count": 1,
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
-      "dates": [
-        "2026-11-26"
-      ],
-      "gapsWeekdays": [],
-      "meanGapWeekdays": null,
-      "sdGapWeekdays": null,
-      "prediction": null,
-      "prices": {
-        "external": {
-          "n": 1,
-          "mean": 16.9,
-          "sd": null,
-          "min": 16.9,
-          "max": 16.9
-        },
-        "internal": {
-          "n": 1,
-          "mean": 12.9,
-          "sd": null,
-          "min": 12.9,
-          "max": 12.9
-        },
-        "students": {
-          "n": 1,
-          "mean": 8.9,
-          "sd": null,
-          "min": 8.9,
-          "max": 8.9
-        }
-      }
-    },
-    {
       "id": 65,
       "name": "Planted, Viennese Style",
       "nameDe": "Planted Wiener Art",
@@ -33012,6 +33240,53 @@
       }
     },
     {
+      "id": 808,
+      "name": "Saltimbocca & Saffron Risotto",
+      "nameDe": "Saltimbocca & Safranrisotto",
+      "facility": "FUSION meal",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 1,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 17.5,
+          "sd": null,
+          "min": 17.5,
+          "max": 17.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 14.5,
+          "sd": null,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 11.5,
+          "sd": null,
+          "min": 11.5,
+          "max": 11.5
+        }
+      }
+    },
+    {
       "id": 72,
       "name": "Samosa Chaat",
       "nameDe": "Samosa Chaat",
@@ -33623,23 +33898,23 @@
       }
     },
     {
-      "id": 326,
-      "name": "Shirataki Noodless",
-      "nameDe": "Shirataki Noodless",
-      "facility": "food market",
-      "diet": "vegan",
+      "id": 809,
+      "name": "Shrimp & Sweet Chili Sauce",
+      "nameDe": "Crevetten & Sweet-Chilisauce",
+      "facility": "FUSION meal",
+      "diet": "fish",
       "dietDays": {
-        "vegan": 1,
+        "vegan": 0,
         "vegetarian": 0,
-        "fish": 0,
+        "fish": 1,
         "meat": 0,
         "unclassified": 0
       },
       "count": 1,
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-09-28",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
       "dates": [
-        "2026-09-28"
+        "2026-12-14"
       ],
       "gapsWeekdays": [],
       "meanGapWeekdays": null,
@@ -33648,24 +33923,24 @@
       "prices": {
         "external": {
           "n": 1,
-          "mean": 16.5,
+          "mean": 14.5,
           "sd": null,
-          "min": 16.5,
-          "max": 16.5
+          "min": 14.5,
+          "max": 14.5
         },
         "internal": {
           "n": 1,
-          "mean": 13.5,
+          "mean": 12.9,
           "sd": null,
-          "min": 13.5,
-          "max": 13.5
+          "min": 12.9,
+          "max": 12.9
         },
         "students": {
           "n": 1,
-          "mean": 9.5,
+          "mean": 10.5,
           "sd": null,
-          "min": 9.5,
-          "max": 9.5
+          "min": 10.5,
+          "max": 10.5
         }
       }
     },
@@ -40677,7 +40952,7 @@
     {
       "facility": "food market",
       "line": "fire",
-      "dishDays": 105,
+      "dishDays": 106,
       "dishes": [
         {
           "id": 209,
@@ -41091,6 +41366,17 @@
           "lastSeen": "2026-10-12",
           "dates": [
             "2026-10-12"
+          ]
+        },
+        {
+          "id": 810,
+          "name": "Chicken Drumsticks with Za'atar",
+          "nameDe": "Zaatar Pouletschenkel",
+          "count": 1,
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-12-14"
           ]
         },
         {
@@ -41549,7 +41835,7 @@
     {
       "facility": "food market",
       "line": "green daily",
-      "dishDays": 103,
+      "dishDays": 104,
       "dishes": [
         {
           "id": 52,
@@ -42021,6 +42307,17 @@
           ]
         },
         {
+          "id": 811,
+          "name": "Eggplant Gratin",
+          "nameDe": "Melanzane gratinate",
+          "count": 1,
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-12-14"
+          ]
+        },
+        {
           "id": 322,
           "name": "Eggplant Parmigiana",
           "nameDe": "Parmigiana di melanzane",
@@ -42399,15 +42696,15 @@
     {
       "facility": "food market",
       "line": "green delight",
-      "dishDays": 94,
+      "dishDays": 95,
       "dishes": [
         {
           "id": 33,
           "name": "Choose 5",
           "nameDe": "Choose 5",
-          "count": 93,
+          "count": 94,
           "firstSeen": "2026-08-05",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-08-05",
             "2026-08-06",
@@ -42501,7 +42798,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         },
         {
@@ -42520,7 +42818,7 @@
     {
       "facility": "food market",
       "line": "grill",
-      "dishDays": 102,
+      "dishDays": 103,
       "dishes": [
         {
           "id": 147,
@@ -42653,6 +42951,18 @@
           "dates": [
             "2026-09-17",
             "2026-12-03"
+          ]
+        },
+        {
+          "id": 321,
+          "name": "Crispy Spicy Pork",
+          "nameDe": "Crispy Spicy Pork",
+          "count": 2,
+          "firstSeen": "2026-09-28",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-09-28",
+            "2026-12-14"
           ]
         },
         {
@@ -42995,17 +43305,6 @@
           "lastSeen": "2026-10-14",
           "dates": [
             "2026-10-14"
-          ]
-        },
-        {
-          "id": 321,
-          "name": "Crispy Spicy Pork",
-          "nameDe": "Crispy Spicy Pork",
-          "count": 1,
-          "firstSeen": "2026-09-28",
-          "lastSeen": "2026-09-28",
-          "dates": [
-            "2026-09-28"
           ]
         },
         {
@@ -43409,7 +43708,7 @@
     {
       "facility": "food market",
       "line": "pasta classica",
-      "dishDays": 54,
+      "dishDays": 55,
       "dishes": [
         {
           "id": 49,
@@ -43494,6 +43793,18 @@
           "dates": [
             "2026-09-17",
             "2026-12-03"
+          ]
+        },
+        {
+          "id": 323,
+          "name": "Gnocchetti with Tuna",
+          "nameDe": "Gnocchetti al tonno",
+          "count": 2,
+          "firstSeen": "2026-09-28",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-09-28",
+            "2026-12-14"
           ]
         },
         {
@@ -43642,17 +43953,6 @@
           "lastSeen": "2026-09-02",
           "dates": [
             "2026-09-02"
-          ]
-        },
-        {
-          "id": 323,
-          "name": "Gnocchetti with Tuna",
-          "nameDe": "Gnocchetti al tonno",
-          "count": 1,
-          "firstSeen": "2026-09-28",
-          "lastSeen": "2026-09-28",
-          "dates": [
-            "2026-09-28"
           ]
         },
         {
@@ -44286,7 +44586,7 @@
     {
       "facility": "food market",
       "line": "pasta della nonna",
-      "dishDays": 104,
+      "dishDays": 105,
       "dishes": [
         {
           "id": 81,
@@ -44544,6 +44844,18 @@
           "dates": [
             "2026-08-11",
             "2026-11-03"
+          ]
+        },
+        {
+          "id": 326,
+          "name": "Shirataki Noodless",
+          "nameDe": "Shirataki Noodless",
+          "count": 2,
+          "firstSeen": "2026-09-28",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-09-28",
+            "2026-12-14"
           ]
         },
         {
@@ -44949,17 +45261,6 @@
           ]
         },
         {
-          "id": 326,
-          "name": "Shirataki Noodless",
-          "nameDe": "Shirataki Noodless",
-          "count": 1,
-          "firstSeen": "2026-09-28",
-          "lastSeen": "2026-09-28",
-          "dates": [
-            "2026-09-28"
-          ]
-        },
-        {
           "id": 225,
           "name": "Tagliatelle & Saut\u00e9ed Porcini Mushrooms",
           "nameDe": "Tagliatelle mit gebratenen Steinpilzen",
@@ -45107,15 +45408,15 @@
     {
       "facility": "food market",
       "line": "pizza classica",
-      "dishDays": 88,
+      "dishDays": 89,
       "dishes": [
         {
           "id": 64,
           "name": "Pizza Margherita",
           "nameDe": "Pizza Margherita",
-          "count": 87,
+          "count": 88,
           "firstSeen": "2026-08-05",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-08-05",
             "2026-08-06",
@@ -45203,7 +45504,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         },
         {
@@ -45240,7 +45542,7 @@
     {
       "facility": "food market",
       "line": "pizza mamma mia",
-      "dishDays": 56,
+      "dishDays": 57,
       "dishes": [
         {
           "id": 126,
@@ -45291,6 +45593,21 @@
           ]
         },
         {
+          "id": 325,
+          "name": "Prosciutto and Salami Pizza",
+          "nameDe": "Pizza Prosciutto e Salami",
+          "count": 5,
+          "firstSeen": "2026-09-28",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-09-28",
+            "2026-09-29",
+            "2026-11-09",
+            "2026-11-10",
+            "2026-12-14"
+          ]
+        },
+        {
           "id": 493,
           "name": "Pizza Bruschetta",
           "nameDe": "Pizza Bruschetta",
@@ -45316,20 +45633,6 @@
             "2026-09-24",
             "2026-12-09",
             "2026-12-10"
-          ]
-        },
-        {
-          "id": 325,
-          "name": "Prosciutto and Salami Pizza",
-          "nameDe": "Pizza Prosciutto Salami",
-          "count": 4,
-          "firstSeen": "2026-09-28",
-          "lastSeen": "2026-11-10",
-          "dates": [
-            "2026-09-28",
-            "2026-09-29",
-            "2026-11-09",
-            "2026-11-10"
           ]
         },
         {
@@ -45513,15 +45816,15 @@
     {
       "facility": "FUSION meal",
       "line": "FRESH ISLAND",
-      "dishDays": 70,
+      "dishDays": 71,
       "dishes": [
         {
           "id": 142,
           "name": "Salad Buffet",
           "nameDe": "Salat Buffet",
-          "count": 70,
+          "count": 71,
           "firstSeen": "2026-09-07",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-09-07",
             "2026-09-08",
@@ -45592,7 +45895,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         }
       ]
@@ -45600,15 +45904,15 @@
     {
       "facility": "FUSION meal",
       "line": "GLOBETROTTER",
-      "dishDays": 70,
+      "dishDays": 71,
       "dishes": [
         {
           "id": 139,
           "name": "Hot Buffet",
           "nameDe": "Warmes Buffet",
-          "count": 70,
+          "count": 71,
           "firstSeen": "2026-09-07",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-09-07",
             "2026-09-08",
@@ -45679,7 +45983,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         }
       ]
@@ -45687,7 +45992,7 @@
     {
       "facility": "FUSION meal",
       "line": "MEATWORKS",
-      "dishDays": 80,
+      "dishDays": 81,
       "dishes": [
         {
           "id": 316,
@@ -45700,6 +46005,18 @@
             "2026-09-28",
             "2026-10-27",
             "2026-12-02"
+          ]
+        },
+        {
+          "id": 289,
+          "name": "Cevapcici ",
+          "nameDe": "Cevapcici ",
+          "count": 2,
+          "firstSeen": "2026-09-24",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-09-24",
+            "2026-12-14"
           ]
         },
         {
@@ -45913,17 +46230,6 @@
           "lastSeen": "2026-12-01",
           "dates": [
             "2026-12-01"
-          ]
-        },
-        {
-          "id": 289,
-          "name": "Cevapcici ",
-          "nameDe": "Cevapcici ",
-          "count": 1,
-          "firstSeen": "2026-09-24",
-          "lastSeen": "2026-09-24",
-          "dates": [
-            "2026-09-24"
           ]
         },
         {
@@ -46514,15 +46820,15 @@
     {
       "facility": "FUSION meal",
       "line": "POWER KITCHEN",
-      "dishDays": 70,
+      "dishDays": 71,
       "dishes": [
         {
           "id": 141,
           "name": "Protein Buffet",
           "nameDe": "Protein Buffet",
-          "count": 70,
+          "count": 71,
           "firstSeen": "2026-09-07",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-09-07",
             "2026-09-08",
@@ -46593,7 +46899,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         }
       ]
@@ -46601,7 +46908,7 @@
     {
       "facility": "FUSION meal",
       "line": "SOUL FOOD",
-      "dishDays": 76,
+      "dishDays": 77,
       "dishes": [
         {
           "id": 172,
@@ -47186,6 +47493,17 @@
           ]
         },
         {
+          "id": 808,
+          "name": "Saltimbocca & Saffron Risotto",
+          "nameDe": "Saltimbocca & Safranrisotto",
+          "count": 1,
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-12-14"
+          ]
+        },
+        {
           "id": 272,
           "name": "Spanish-Style Veal Burger",
           "nameDe": "Kalbs-Burger Spanish Style",
@@ -47344,7 +47662,7 @@
     {
       "facility": "FUSION meal",
       "line": "VEGAN",
-      "dishDays": 78,
+      "dishDays": 79,
       "dishes": [
         {
           "id": 474,
@@ -47407,6 +47725,18 @@
           "dates": [
             "2026-11-13",
             "2026-11-20"
+          ]
+        },
+        {
+          "id": 713,
+          "name": "Planted Hacksteak",
+          "nameDe": "Planted-Hacksteak",
+          "count": 2,
+          "firstSeen": "2026-11-26",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-11-26",
+            "2026-12-14"
           ]
         },
         {
@@ -47895,17 +48225,6 @@
           ]
         },
         {
-          "id": 713,
-          "name": "Planted Hacksteak",
-          "nameDe": "Planted Hacksteak",
-          "count": 1,
-          "firstSeen": "2026-11-26",
-          "lastSeen": "2026-11-26",
-          "dates": [
-            "2026-11-26"
-          ]
-        },
-        {
           "id": 621,
           "name": "Protein Stir-Fry ",
           "nameDe": "Proteingeschnetzeltes ",
@@ -48119,7 +48438,7 @@
     {
       "facility": "FUSION meal",
       "line": "VEGGIE",
-      "dishDays": 77,
+      "dishDays": 78,
       "dishes": [
         {
           "id": 375,
@@ -48391,6 +48710,17 @@
           "lastSeen": "2026-10-30",
           "dates": [
             "2026-10-30"
+          ]
+        },
+        {
+          "id": 807,
+          "name": "Linguine & Mushroom Stroganoff",
+          "nameDe": "Linguine & Pilz-Stroganoff",
+          "count": 1,
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-12-14"
           ]
         },
         {
@@ -48893,7 +49223,7 @@
     {
       "facility": "FUSION meal",
       "line": "WORLD OF ASIA",
-      "dishDays": 84,
+      "dishDays": 85,
       "dishes": [
         {
           "id": 161,
@@ -49450,6 +49780,17 @@
           ]
         },
         {
+          "id": 809,
+          "name": "Shrimp & Sweet Chili Sauce",
+          "nameDe": "Crevetten & Sweet-Chilisauce",
+          "count": 1,
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-12-14"
+          ]
+        },
+        {
           "id": 555,
           "name": "Siamese Pork Curry",
           "nameDe": "Siam Pork Curry",
@@ -49674,7 +50015,7 @@
     {
       "facility": "FUSION meal",
       "line": "WORLD OF ASIA VEGGIE",
-      "dishDays": 81,
+      "dishDays": 82,
       "dishes": [
         {
           "id": 240,
@@ -49752,6 +50093,18 @@
           "dates": [
             "2026-09-21",
             "2026-11-06"
+          ]
+        },
+        {
+          "id": 677,
+          "name": "Chana Masala ",
+          "nameDe": "Chana Masala ",
+          "count": 2,
+          "firstSeen": "2026-11-20",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-11-20",
+            "2026-12-14"
           ]
         },
         {
@@ -49935,17 +50288,6 @@
           "lastSeen": "2026-11-25",
           "dates": [
             "2026-11-25"
-          ]
-        },
-        {
-          "id": 677,
-          "name": "Chana Masala ",
-          "nameDe": "Chana Masala ",
-          "count": 1,
-          "firstSeen": "2026-11-20",
-          "lastSeen": "2026-11-20",
-          "dates": [
-            "2026-11-20"
           ]
         },
         {
@@ -50382,15 +50724,15 @@
     {
       "facility": "Mendokoro",
       "line": "Ichi",
-      "dishDays": 88,
+      "dishDays": 89,
       "dishes": [
         {
           "id": 3,
           "name": "Miso Ramen",
           "nameDe": "Miso Ramen",
-          "count": 88,
+          "count": 89,
           "firstSeen": "2026-08-05",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-08-05",
             "2026-08-06",
@@ -50479,7 +50821,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         }
       ]
@@ -50487,15 +50830,15 @@
     {
       "facility": "Mendokoro",
       "line": "Ni",
-      "dishDays": 88,
+      "dishDays": 89,
       "dishes": [
         {
           "id": 4,
           "name": "Shoyu Ramen",
           "nameDe": "Shoyu Ramen",
-          "count": 88,
+          "count": 89,
           "firstSeen": "2026-08-05",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-08-05",
             "2026-08-06",
@@ -50584,7 +50927,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         }
       ]
@@ -50592,7 +50936,7 @@
     {
       "facility": "Mendokoro",
       "line": "Roku",
-      "dishDays": 88,
+      "dishDays": 89,
       "dishes": [
         {
           "id": 5,
@@ -50646,9 +50990,9 @@
           "id": 318,
           "name": "Kimchi ramen",
           "nameDe": "Kimchi Ramen",
-          "count": 31,
+          "count": 32,
           "firstSeen": "2026-09-28",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-09-28",
             "2026-09-29",
@@ -50680,7 +51024,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         },
         {
@@ -50717,15 +51062,15 @@
     {
       "facility": "Mendokoro",
       "line": "San",
-      "dishDays": 88,
+      "dishDays": 89,
       "dishes": [
         {
           "id": 107,
           "name": "Tantanmen Ramen",
           "nameDe": "Tantanmen Ramen",
-          "count": 51,
+          "count": 52,
           "firstSeen": "2026-08-31",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-08-31",
             "2026-09-01",
@@ -50777,7 +51122,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         },
         {
@@ -50842,15 +51188,15 @@
     {
       "facility": "Mendokoro",
       "line": "Shi",
-      "dishDays": 88,
+      "dishDays": 89,
       "dishes": [
         {
           "id": 1,
           "name": "Chicken Tonkatsu Bowl",
           "nameDe": "Chicken Tonkatsu Bowl",
-          "count": 69,
+          "count": 70,
           "firstSeen": "2026-08-05",
-          "lastSeen": "2026-12-11",
+          "lastSeen": "2026-12-14",
           "dates": [
             "2026-08-05",
             "2026-08-06",
@@ -50920,7 +51266,8 @@
             "2026-12-08",
             "2026-12-09",
             "2026-12-10",
-            "2026-12-11"
+            "2026-12-11",
+            "2026-12-14"
           ]
         },
         {
