@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-14T10:16:14Z",
+  "dataAsOf": "2026-12-14T11:48:54Z",
   "priceGroups": [
     "students",
     "internal",
@@ -14,19 +14,19 @@
     {
       "name": "food market",
       "days": 94,
-      "dishDays": 764,
+      "dishDays": 765,
       "firstSeen": "2026-08-05",
       "lastSeen": "2026-12-14",
       "diet": {
         "vegan": 123,
         "vegetarian": 183,
         "fish": 36,
-        "meat": 296,
+        "meat": 297,
         "unclassified": 126
       },
       "prices": {
         "external": {
-          "n": 764,
+          "n": 765,
           "min": 7.5,
           "p25": 14.5,
           "median": 15.5,
@@ -35,7 +35,7 @@
           "mean": 15.91
         },
         "internal": {
-          "n": 764,
+          "n": 765,
           "min": 7.5,
           "p25": 11.5,
           "median": 12.5,
@@ -44,7 +44,7 @@
           "mean": 12.91
         },
         "students": {
-          "n": 764,
+          "n": 765,
           "min": 5.0,
           "p25": 7.0,
           "median": 8.5,
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 94,
-    "dishDays": 1904,
+    "dishDays": 1905,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-14",
     "diet": {
       "vegan": 288,
       "vegetarian": 788,
       "fish": 48,
-      "meat": 654,
+      "meat": 655,
       "unclassified": 126
     },
     "prices": {
       "external": {
-        "n": 1904,
+        "n": 1905,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.61
       },
       "internal": {
-        "n": 1904,
+        "n": 1905,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,13 +174,13 @@
         "mean": 11.95
       },
       "students": {
-        "n": 1904,
+        "n": 1905,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
         "p75": 10.5,
         "max": 13.8,
-        "mean": 9.02
+        "mean": 9.03
       }
     }
   },
@@ -20452,6 +20452,53 @@
           "sd": null,
           "min": 8.5,
           "max": 8.5
+        }
+      }
+    },
+    {
+      "id": 812,
+      "name": "Crispy Pork",
+      "nameDe": "Crispy Pork",
+      "facility": "food market",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 1,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 18.5,
+          "sd": null,
+          "min": 18.5,
+          "max": 18.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 15.5,
+          "sd": null,
+          "min": 15.5,
+          "max": 15.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 12.5,
+          "sd": null,
+          "min": 12.5,
+          "max": 12.5
         }
       }
     },
@@ -42818,7 +42865,7 @@
     {
       "facility": "food market",
       "line": "grill",
-      "dishDays": 103,
+      "dishDays": 104,
       "dishes": [
         {
           "id": 147,
@@ -43305,6 +43352,17 @@
           "lastSeen": "2026-10-14",
           "dates": [
             "2026-10-14"
+          ]
+        },
+        {
+          "id": 812,
+          "name": "Crispy Pork",
+          "nameDe": "Crispy Pork",
+          "count": 1,
+          "firstSeen": "2026-12-14",
+          "lastSeen": "2026-12-14",
+          "dates": [
+            "2026-12-14"
           ]
         },
         {
