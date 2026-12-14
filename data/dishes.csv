@@ -1881,26 +1881,28 @@ dish_id,date,facility,facility_id,line,name_en,name_de,diet,first_seen_at,last_s
 64,2026-12-11,food market,19,pizza classica,Pizza Margherita,Pizza Margherita,vegetarian,2026-12-11T04:10:54Z,2026-12-11T12:38:43Z,,7.0,11.5,14.5,857,9.6,5.3,29,1.28,1.2,2.5
 309,2026-12-11,food market,19,green daily,Tofu Satay,Tofu Satay,vegan,2026-12-11T04:10:54Z,2026-12-11T12:38:43Z,,7.0,11.5,14.5,562,4.9,5.6,16,0.94,2.1,2.2
 805,2026-12-11,food market,19,pasta della nonna,Truffle Cheese Pasta,Truffle Cheese Pasta,unclassified,2026-12-11T04:10:54Z,2026-12-11T12:38:43Z,,9.5,13.5,16.5,740,6.2,6.2,23,0.42,2.2,2.9
-289,2026-12-14,FUSION meal,20,MEATWORKS,Cevapcici ,Cevapcici ,meat,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,8.5,12.5,15.5,,,,,,,
-677,2026-12-14,FUSION meal,20,WORLD OF ASIA VEGGIE,Chana Masala ,Chana Masala ,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,8.5,10.5,12.5,,,,,,,
-139,2026-12-14,FUSION meal,20,GLOBETROTTER,Hot Buffet,Warmes Buffet,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,2.5,2.9,3.4,,,,,,,
-807,2026-12-14,FUSION meal,20,VEGGIE,Linguine & Mushroom Stroganoff,Linguine & Pilz-Stroganoff,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,7.0,11.5,14.5,,,,,,,
-713,2026-12-14,FUSION meal,20,VEGAN,Planted Hacksteak,Planted-Hacksteak,vegan,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,8.9,12.9,16.9,,,,,,,
-141,2026-12-14,FUSION meal,20,POWER KITCHEN,Protein Buffet,Protein Buffet,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,2.5,2.9,3.4,,,,,,,
-142,2026-12-14,FUSION meal,20,FRESH ISLAND,Salad Buffet,Salat Buffet,vegan,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,2.5,2.9,3.4,,,,,,,
-808,2026-12-14,FUSION meal,20,SOUL FOOD,Saltimbocca & Saffron Risotto,Saltimbocca & Safranrisotto,meat,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,11.5,14.5,17.5,,,,,,,
-809,2026-12-14,FUSION meal,20,WORLD OF ASIA,Shrimp & Sweet Chili Sauce,Crevetten & Sweet-Chilisauce,fish,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,10.5,12.9,14.5,,,,,,,
-1,2026-12-14,Mendokoro,16,Shi,Chicken Tonkatsu Bowl,Chicken Tonkatsu Bowl,meat,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,13.8,15.8,18.8,733,5.8,3.8,29,1.06,6.1,0.5
-318,2026-12-14,Mendokoro,16,Roku,Kimchi ramen,Kimchi Ramen,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,12.5,14.5,17.5,314,1.4,1.5,1.8,0.48,1.3,0.2
-3,2026-12-14,Mendokoro,16,Ichi,Miso Ramen,Miso Ramen,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,10.5,12.5,15.5,293,2.8,3.6,10,1.22,0.9,0.2
-4,2026-12-14,Mendokoro,16,Ni,Shoyu Ramen,Shoyu Ramen,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,10.5,12.5,15.5,308,2.9,3.7,11,1.30,0.8,0.2
-107,2026-12-14,Mendokoro,16,San,Tantanmen Ramen,Tantanmen Ramen,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,12.5,14.5,17.5,312,3.8,3.5,10,1.29,0.9,0.2
+289,2026-12-14,FUSION meal,20,MEATWORKS,Cevapcici ,Cevapcici ,meat,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,8.5,12.5,15.5,,,,,,,
+677,2026-12-14,FUSION meal,20,WORLD OF ASIA VEGGIE,Chana Masala ,Chana Masala ,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,8.5,10.5,12.5,,,,,,,
+139,2026-12-14,FUSION meal,20,GLOBETROTTER,Hot Buffet,Warmes Buffet,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,2.5,2.9,3.4,,,,,,,
+807,2026-12-14,FUSION meal,20,VEGGIE,Linguine & Mushroom Stroganoff,Linguine & Pilz-Stroganoff,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,7.0,11.5,14.5,,,,,,,
+713,2026-12-14,FUSION meal,20,VEGAN,Planted Hacksteak,Planted-Hacksteak,vegan,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,8.9,12.9,16.9,,,,,,,
+141,2026-12-14,FUSION meal,20,POWER KITCHEN,Protein Buffet,Protein Buffet,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,2.5,2.9,3.4,,,,,,,
+142,2026-12-14,FUSION meal,20,FRESH ISLAND,Salad Buffet,Salat Buffet,vegan,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,2.5,2.9,3.4,,,,,,,
+808,2026-12-14,FUSION meal,20,SOUL FOOD,Saltimbocca & Saffron Risotto,Saltimbocca & Safranrisotto,meat,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,11.5,14.5,17.5,,,,,,,
+809,2026-12-14,FUSION meal,20,WORLD OF ASIA,Shrimp & Sweet Chili Sauce,Crevetten & Sweet-Chilisauce,fish,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,10.5,12.9,14.5,,,,,,,
+1,2026-12-14,Mendokoro,16,Shi,Chicken Tonkatsu Bowl,Chicken Tonkatsu Bowl,meat,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,13.8,15.8,18.8,733,5.8,3.8,29,1.06,6.1,0.5
+318,2026-12-14,Mendokoro,16,Roku,Kimchi ramen,Kimchi Ramen,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,12.5,14.5,17.5,314,1.4,1.5,1.8,0.48,1.3,0.2
+3,2026-12-14,Mendokoro,16,Ichi,Miso Ramen,Miso Ramen,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,10.5,12.5,15.5,293,2.8,3.6,10,1.22,0.9,0.2
+4,2026-12-14,Mendokoro,16,Ni,Shoyu Ramen,Shoyu Ramen,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,10.5,12.5,15.5,308,2.9,3.7,11,1.30,0.8,0.2
+107,2026-12-14,Mendokoro,16,San,Tantanmen Ramen,Tantanmen Ramen,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,12.5,14.5,17.5,312,3.8,3.5,10,1.29,0.9,0.2
 810,2026-12-14,food market,19,fire,Chicken Drumsticks with Za'atar,Zaatar Pouletschenkel,meat,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,8.5,12.5,15.5,728,7.8,9.3,15,1.99,2.9,2.2
-33,2026-12-14,food market,19,green delight,Choose 5,Choose 5,unclassified,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,9.9,13.9,16.9,0.0,0.0,0.0,0.0,0.00,0.0,0.0
+311,2026-12-14,food market,19,fire,Chicken Nuggets,Chicken Nuggets,meat,2026-12-14T12:36:36Z,2026-12-14T12:36:36Z,,8.5,12.5,15.5,728,7.8,9.3,15,1.99,2.9,2.2
+33,2026-12-14,food market,19,green delight,Choose 5,Choose 5,unclassified,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,9.9,13.9,16.9,0.0,0.0,0.0,0.0,0.00,0.0,0.0
 812,2026-12-14,food market,19,grill,Crispy Pork,Crispy Pork,meat,2026-12-14T11:48:54Z,2026-12-14T11:48:54Z,2026-12-14T12:16:54Z,12.5,15.5,18.5,749,6.8,9.3,16,0.99,2.7,1.1
 321,2026-12-14,food market,19,grill,Crispy Spicy Pork,Crispy Spicy Pork,meat,2026-12-14T04:12:25Z,2026-12-14T10:16:14Z,,12.5,15.5,18.5,749,6.8,9.3,16,0.99,2.7,1.1
 811,2026-12-14,food market,19,green daily,Eggplant Gratin,Melanzane gratinate,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,7.0,11.5,14.5,496,5.9,5.2,11,0.50,2.2,2.0
-323,2026-12-14,food market,19,pasta classica,Gnocchetti with Tuna,Gnocchetti al tonno,fish,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,8.5,12.5,15.5,632,7.7,2.1,25,0.47,2.4,0.5
-64,2026-12-14,food market,19,pizza classica,Pizza Margherita,Pizza Margherita,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,7.0,11.5,14.5,858,9.6,5.3,29,1.28,1.2,2.5
-325,2026-12-14,food market,19,pizza mamma mia,Prosciutto and Salami Pizza,Pizza Prosciutto e Salami,meat,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,11.5,14.5,17.5,886,12,8.5,21,1.44,1.0,4.1
-326,2026-12-14,food market,19,pasta della nonna,Shirataki Noodless,Shirataki Noodless,vegan,2026-12-14T04:12:25Z,2026-12-14T12:16:54Z,,9.5,13.5,16.5,511,5.3,2.4,19,2.13,4.3,0.3
+323,2026-12-14,food market,19,pasta classica,Gnocchetti with Tuna,Gnocchetti al tonno,fish,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,8.5,12.5,15.5,632,7.7,2.1,25,0.47,2.4,0.5
+64,2026-12-14,food market,19,pizza classica,Pizza Margherita,Pizza Margherita,vegetarian,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,7.0,11.5,14.5,858,9.6,5.3,29,1.28,1.2,2.5
+325,2026-12-14,food market,19,pizza mamma mia,Prosciutto and Salami Pizza,Pizza Prosciutto e Salami,meat,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,11.5,14.5,17.5,886,12,8.5,21,1.44,1.0,4.1
+326,2026-12-14,food market,19,pasta della nonna,Shirataki Noodless,Shirataki Noodless,vegan,2026-12-14T04:12:25Z,2026-12-14T12:36:36Z,,9.5,13.5,16.5,511,5.3,2.4,19,2.13,4.3,0.3
+813,2026-12-14,food market,19,green daily,Vegetable Sticks,Gemüsesticks,vegetarian,2026-12-14T12:36:36Z,2026-12-14T12:36:36Z,,7.0,11.5,14.5,496,5.9,5.2,11,0.50,2.2,2.0
