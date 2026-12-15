@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-15T06:25:45Z",
+  "dataAsOf": "2026-12-15T07:19:32Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,43 +57,43 @@
     {
       "name": "FUSION meal",
       "days": 72,
-      "dishDays": 704,
+      "dishDays": 705,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-15",
       "diet": {
         "vegan": 167,
         "vegetarian": 291,
         "fish": 12,
-        "meat": 234,
+        "meat": 235,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 704,
+          "n": 705,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
           "p75": 15.5,
           "max": 18.5,
-          "mean": 11.6
+          "mean": 11.61
         },
         "internal": {
-          "n": 704,
+          "n": 705,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
           "p75": 12.9,
           "max": 15.5,
-          "mean": 9.54
+          "mean": 9.55
         },
         "students": {
-          "n": 704,
+          "n": 705,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
           "p75": 8.9,
           "max": 12.5,
-          "mean": 7.13
+          "mean": 7.14
         }
       }
     },
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 95,
-    "dishDays": 1929,
+    "dishDays": 1930,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-15",
     "diet": {
       "vegan": 291,
       "vegetarian": 800,
       "fish": 48,
-      "meat": 663,
+      "meat": 664,
       "unclassified": 127
     },
     "prices": {
       "external": {
-        "n": 1929,
+        "n": 1930,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.61
       },
       "internal": {
-        "n": 1929,
+        "n": 1930,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.95
       },
       "students": {
-        "n": 1929,
+        "n": 1930,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -6256,6 +6256,56 @@
         60
       ],
       "meanGapWeekdays": 60.0,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 2,
+          "mean": 17.5,
+          "sd": 0.0,
+          "min": 17.5,
+          "max": 17.5
+        },
+        "internal": {
+          "n": 2,
+          "mean": 14.5,
+          "sd": 0.0,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "students": {
+          "n": 2,
+          "mean": 11.5,
+          "sd": 0.0,
+          "min": 11.5,
+          "max": 11.5
+        }
+      }
+    },
+    {
+      "id": 776,
+      "name": "Cheeseburger",
+      "nameDe": "Cheeseburger",
+      "facility": "FUSION meal",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 2,
+        "unclassified": 0
+      },
+      "count": 2,
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-15",
+      "dates": [
+        "2026-12-08",
+        "2026-12-15"
+      ],
+      "gapsWeekdays": [
+        5
+      ],
+      "meanGapWeekdays": 5.0,
       "sdGapWeekdays": null,
       "prediction": null,
       "prices": {
@@ -17676,53 +17726,6 @@
           "sd": null,
           "min": 7.0,
           "max": 7.0
-        }
-      }
-    },
-    {
-      "id": 776,
-      "name": "Cheeseburger",
-      "nameDe": "Cheeseburger",
-      "facility": "FUSION meal",
-      "diet": "meat",
-      "dietDays": {
-        "vegan": 0,
-        "vegetarian": 0,
-        "fish": 0,
-        "meat": 1,
-        "unclassified": 0
-      },
-      "count": 1,
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "dates": [
-        "2026-12-08"
-      ],
-      "gapsWeekdays": [],
-      "meanGapWeekdays": null,
-      "sdGapWeekdays": null,
-      "prediction": null,
-      "prices": {
-        "external": {
-          "n": 1,
-          "mean": 17.5,
-          "sd": null,
-          "min": 17.5,
-          "max": 17.5
-        },
-        "internal": {
-          "n": 1,
-          "mean": 14.5,
-          "sd": null,
-          "min": 14.5,
-          "max": 14.5
-        },
-        "students": {
-          "n": 1,
-          "mean": 11.5,
-          "sd": null,
-          "min": 11.5,
-          "max": 11.5
         }
       }
     },
@@ -47383,7 +47386,7 @@
     {
       "facility": "FUSION meal",
       "line": "SOUL FOOD",
-      "dishDays": 78,
+      "dishDays": 79,
       "dishes": [
         {
           "id": 172,
@@ -47410,6 +47413,18 @@
             "2026-10-05",
             "2026-10-26",
             "2026-11-16"
+          ]
+        },
+        {
+          "id": 776,
+          "name": "Cheeseburger",
+          "nameDe": "Cheeseburger",
+          "count": 2,
+          "firstSeen": "2026-12-08",
+          "lastSeen": "2026-12-15",
+          "dates": [
+            "2026-12-08",
+            "2026-12-15"
           ]
         },
         {
@@ -47591,17 +47606,6 @@
           "lastSeen": "2026-10-23",
           "dates": [
             "2026-10-23"
-          ]
-        },
-        {
-          "id": 776,
-          "name": "Cheeseburger",
-          "nameDe": "Cheeseburger",
-          "count": 1,
-          "firstSeen": "2026-12-08",
-          "lastSeen": "2026-12-08",
-          "dates": [
-            "2026-12-08"
           ]
         },
         {
