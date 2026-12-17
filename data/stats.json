@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-17T04:00:15Z",
+  "dataAsOf": "2026-12-17T06:56:48Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,19 +57,19 @@
     {
       "name": "FUSION meal",
       "days": 74,
-      "dishDays": 724,
+      "dishDays": 725,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-17",
       "diet": {
         "vegan": 172,
         "vegetarian": 299,
         "fish": 12,
-        "meat": 241,
+        "meat": 242,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 724,
+          "n": 725,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
@@ -78,7 +78,7 @@
           "mean": 11.61
         },
         "internal": {
-          "n": 724,
+          "n": 725,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
@@ -87,13 +87,13 @@
           "mean": 9.55
         },
         "students": {
-          "n": 724,
+          "n": 725,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
           "p75": 8.9,
           "max": 12.5,
-          "mean": 7.13
+          "mean": 7.14
         }
       }
     },
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 97,
-    "dishDays": 1976,
+    "dishDays": 1977,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-17",
     "diet": {
       "vegan": 299,
       "vegetarian": 822,
       "fish": 48,
-      "meat": 678,
+      "meat": 679,
       "unclassified": 129
     },
     "prices": {
       "external": {
-        "n": 1976,
+        "n": 1977,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.61
       },
       "internal": {
-        "n": 1976,
+        "n": 1977,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.95
       },
       "students": {
-        "n": 1976,
+        "n": 1977,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -15766,24 +15766,24 @@
       "prices": {
         "external": {
           "n": 1,
-          "mean": 17.5,
+          "mean": 18.5,
           "sd": null,
-          "min": 17.5,
-          "max": 17.5
+          "min": 18.5,
+          "max": 18.5
         },
         "internal": {
           "n": 1,
-          "mean": 14.5,
+          "mean": 15.5,
           "sd": null,
-          "min": 14.5,
-          "max": 14.5
+          "min": 15.5,
+          "max": 15.5
         },
         "students": {
           "n": 1,
-          "mean": 11.5,
+          "mean": 12.5,
           "sd": null,
-          "min": 11.5,
-          "max": 11.5
+          "min": 12.5,
+          "max": 12.5
         }
       }
     },
@@ -24855,6 +24855,53 @@
           "sd": null,
           "min": 8.5,
           "max": 8.5
+        }
+      }
+    },
+    {
+      "id": 834,
+      "name": "Green Pork Curry",
+      "nameDe": "Green-Pork Curry",
+      "facility": "FUSION meal",
+      "diet": "meat",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 0,
+        "fish": 0,
+        "meat": 1,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 14.5,
+          "sd": null,
+          "min": 14.5,
+          "max": 14.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 12.9,
+          "sd": null,
+          "min": 12.9,
+          "max": 12.9
+        },
+        "students": {
+          "n": 1,
+          "mean": 10.5,
+          "sd": null,
+          "min": 10.5,
+          "max": 10.5
         }
       }
     },
@@ -50624,7 +50671,7 @@
     {
       "facility": "FUSION meal",
       "line": "WORLD OF ASIA",
-      "dishDays": 88,
+      "dishDays": 89,
       "dishes": [
         {
           "id": 161,
@@ -50992,6 +51039,17 @@
           "lastSeen": "2026-10-22",
           "dates": [
             "2026-10-22"
+          ]
+        },
+        {
+          "id": 834,
+          "name": "Green Pork Curry",
+          "nameDe": "Green-Pork Curry",
+          "count": 1,
+          "firstSeen": "2026-12-17",
+          "lastSeen": "2026-12-17",
+          "dates": [
+            "2026-12-17"
           ]
         },
         {
