@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-18T06:53:15Z",
+  "dataAsOf": "2026-12-18T07:00:20Z",
   "priceGroups": [
     "students",
     "internal",
@@ -57,19 +57,19 @@
     {
       "name": "FUSION meal",
       "days": 75,
-      "dishDays": 735,
+      "dishDays": 736,
       "firstSeen": "2026-09-07",
       "lastSeen": "2026-12-18",
       "diet": {
         "vegan": 175,
-        "vegetarian": 303,
+        "vegetarian": 304,
         "fish": 13,
         "meat": 244,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 735,
+          "n": 736,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
@@ -78,7 +78,7 @@
           "mean": 11.62
         },
         "internal": {
-          "n": 735,
+          "n": 736,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
@@ -87,7 +87,7 @@
           "mean": 9.55
         },
         "students": {
-          "n": 735,
+          "n": 736,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
@@ -144,19 +144,19 @@
   "overall": {
     "name": "all",
     "days": 98,
-    "dishDays": 1999,
+    "dishDays": 2000,
     "firstSeen": "2026-08-05",
     "lastSeen": "2026-12-18",
     "diet": {
       "vegan": 303,
-      "vegetarian": 832,
+      "vegetarian": 833,
       "fish": 50,
       "meat": 684,
       "unclassified": 130
     },
     "prices": {
       "external": {
-        "n": 1999,
+        "n": 2000,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
@@ -165,7 +165,7 @@
         "mean": 14.6
       },
       "internal": {
-        "n": 1999,
+        "n": 2000,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
@@ -174,7 +174,7 @@
         "mean": 11.95
       },
       "students": {
-        "n": 1999,
+        "n": 2000,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
@@ -40280,6 +40280,53 @@
       }
     },
     {
+      "id": 840,
+      "name": "Vegetable Coconut Curry",
+      "nameDe": "Gem\u00fcse-Kokoscurry",
+      "facility": "FUSION meal",
+      "diet": "vegetarian",
+      "dietDays": {
+        "vegan": 0,
+        "vegetarian": 1,
+        "fish": 0,
+        "meat": 0,
+        "unclassified": 0
+      },
+      "count": 1,
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "gapsWeekdays": [],
+      "meanGapWeekdays": null,
+      "sdGapWeekdays": null,
+      "prediction": null,
+      "prices": {
+        "external": {
+          "n": 1,
+          "mean": 12.5,
+          "sd": null,
+          "min": 12.5,
+          "max": 12.5
+        },
+        "internal": {
+          "n": 1,
+          "mean": 10.5,
+          "sd": null,
+          "min": 10.5,
+          "max": 10.5
+        },
+        "students": {
+          "n": 1,
+          "mean": 8.5,
+          "sd": null,
+          "min": 8.5,
+          "max": 8.5
+        }
+      }
+    },
+    {
       "id": 364,
       "name": "Vegetable Crisps",
       "nameDe": "Pflanzliche Knusperli",
@@ -51850,7 +51897,7 @@
     {
       "facility": "FUSION meal",
       "line": "WORLD OF ASIA VEGGIE",
-      "dishDays": 86,
+      "dishDays": 87,
       "dishes": [
         {
           "id": 240,
@@ -52566,6 +52613,17 @@
           "lastSeen": "2026-10-09",
           "dates": [
             "2026-10-09"
+          ]
+        },
+        {
+          "id": 840,
+          "name": "Vegetable Coconut Curry",
+          "nameDe": "Gem\u00fcse-Kokoscurry",
+          "count": 1,
+          "firstSeen": "2026-12-18",
+          "lastSeen": "2026-12-18",
+          "dates": [
+            "2026-12-18"
           ]
         }
       ]
