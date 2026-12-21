@@ -1,5 +1,5 @@
 {
-  "dataAsOf": "2026-12-18T10:13:42Z",
+  "dataAsOf": "2026-12-21T04:01:16Z",
   "priceGroups": [
     "students",
     "internal",
@@ -7,8 +7,8 @@
   ],
   "dateRange": {
     "from": "2026-08-05",
-    "to": "2026-12-18",
-    "days": 98
+    "to": "2026-12-21",
+    "days": 99
   },
   "facilities": [
     {
@@ -56,44 +56,44 @@
     },
     {
       "name": "FUSION meal",
-      "days": 75,
-      "dishDays": 736,
+      "days": 76,
+      "dishDays": 739,
       "firstSeen": "2026-09-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-21",
       "diet": {
-        "vegan": 175,
-        "vegetarian": 304,
+        "vegan": 177,
+        "vegetarian": 305,
         "fish": 13,
         "meat": 244,
         "unclassified": 0
       },
       "prices": {
         "external": {
-          "n": 736,
+          "n": 739,
           "min": 3.4,
           "p25": 3.4,
           "median": 14.5,
           "p75": 15.5,
           "max": 18.5,
-          "mean": 11.62
+          "mean": 11.58
         },
         "internal": {
-          "n": 736,
+          "n": 739,
           "min": 2.9,
           "p25": 2.9,
           "median": 11.5,
           "p75": 12.9,
           "max": 15.5,
-          "mean": 9.55
+          "mean": 9.53
         },
         "students": {
-          "n": 736,
+          "n": 739,
           "min": 2.5,
           "p25": 2.5,
           "median": 8.5,
           "p75": 8.9,
           "max": 12.5,
-          "mean": 7.14
+          "mean": 7.12
         }
       }
     },
@@ -143,44 +143,44 @@
   ],
   "overall": {
     "name": "all",
-    "days": 98,
-    "dishDays": 2000,
+    "days": 99,
+    "dishDays": 2003,
     "firstSeen": "2026-08-05",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-21",
     "diet": {
-      "vegan": 303,
-      "vegetarian": 833,
+      "vegan": 305,
+      "vegetarian": 834,
       "fish": 50,
       "meat": 684,
       "unclassified": 130
     },
     "prices": {
       "external": {
-        "n": 2000,
+        "n": 2003,
         "min": 3.4,
         "p25": 14.5,
         "median": 15.5,
         "p75": 16.9,
         "max": 19.5,
-        "mean": 14.6
+        "mean": 14.58
       },
       "internal": {
-        "n": 2000,
+        "n": 2003,
         "min": 2.9,
         "p25": 11.5,
         "median": 12.5,
         "p75": 13.9,
         "max": 16.5,
-        "mean": 11.95
+        "mean": 11.93
       },
       "students": {
-        "n": 2000,
+        "n": 2003,
         "min": 2.5,
         "p25": 7.0,
         "median": 9.5,
         "p75": 10.5,
         "max": 13.8,
-        "mean": 9.02
+        "mean": 9.01
       }
     }
   },
@@ -1386,14 +1386,14 @@
       "diet": "vegetarian",
       "dietDays": {
         "vegan": 10,
-        "vegetarian": 65,
+        "vegetarian": 66,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 75,
+      "count": 76,
       "firstSeen": "2026-09-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-21",
       "dates": [
         "2026-09-07",
         "2026-09-08",
@@ -1469,9 +1469,11 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "gapsWeekdays": [
+        1,
         1,
         1,
         1,
@@ -1550,28 +1552,28 @@
       "meanGapWeekdays": 1.0,
       "sdGapWeekdays": 0.0,
       "prediction": {
-        "nextDate": "2026-12-21",
+        "nextDate": "2026-12-22",
         "sigmaWeekdays": 0.0,
-        "earliest": "2026-12-21",
-        "latest": "2026-12-21"
+        "earliest": "2026-12-22",
+        "latest": "2026-12-22"
       },
       "prices": {
         "external": {
-          "n": 75,
+          "n": 76,
           "mean": 3.4,
           "sd": 0.0,
           "min": 3.4,
           "max": 3.4
         },
         "internal": {
-          "n": 75,
+          "n": 76,
           "mean": 2.9,
           "sd": 0.0,
           "min": 2.9,
           "max": 2.9
         },
         "students": {
-          "n": 75,
+          "n": 76,
           "mean": 2.5,
           "sd": 0.0,
           "min": 2.5,
@@ -1584,17 +1586,17 @@
       "name": "Protein Buffet",
       "nameDe": "Protein Buffet",
       "facility": "FUSION meal",
-      "diet": "vegetarian",
+      "diet": "vegan",
       "dietDays": {
-        "vegan": 25,
+        "vegan": 26,
         "vegetarian": 50,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 75,
+      "count": 76,
       "firstSeen": "2026-09-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-21",
       "dates": [
         "2026-09-07",
         "2026-09-08",
@@ -1670,9 +1672,11 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "gapsWeekdays": [
+        1,
         1,
         1,
         1,
@@ -1751,28 +1755,28 @@
       "meanGapWeekdays": 1.0,
       "sdGapWeekdays": 0.0,
       "prediction": {
-        "nextDate": "2026-12-21",
+        "nextDate": "2026-12-22",
         "sigmaWeekdays": 0.0,
-        "earliest": "2026-12-21",
-        "latest": "2026-12-21"
+        "earliest": "2026-12-22",
+        "latest": "2026-12-22"
       },
       "prices": {
         "external": {
-          "n": 75,
+          "n": 76,
           "mean": 3.4,
           "sd": 0.0,
           "min": 3.4,
           "max": 3.4
         },
         "internal": {
-          "n": 75,
+          "n": 76,
           "mean": 2.9,
           "sd": 0.0,
           "min": 2.9,
           "max": 2.9
         },
         "students": {
-          "n": 75,
+          "n": 76,
           "mean": 2.5,
           "sd": 0.0,
           "min": 2.5,
@@ -1787,15 +1791,15 @@
       "facility": "FUSION meal",
       "diet": "vegan",
       "dietDays": {
-        "vegan": 55,
+        "vegan": 56,
         "vegetarian": 20,
         "fish": 0,
         "meat": 0,
         "unclassified": 0
       },
-      "count": 75,
+      "count": 76,
       "firstSeen": "2026-09-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-21",
       "dates": [
         "2026-09-07",
         "2026-09-08",
@@ -1871,9 +1875,11 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "gapsWeekdays": [
+        1,
         1,
         1,
         1,
@@ -1952,28 +1958,28 @@
       "meanGapWeekdays": 1.0,
       "sdGapWeekdays": 0.0,
       "prediction": {
-        "nextDate": "2026-12-21",
+        "nextDate": "2026-12-22",
         "sigmaWeekdays": 0.0,
-        "earliest": "2026-12-21",
-        "latest": "2026-12-21"
+        "earliest": "2026-12-22",
+        "latest": "2026-12-22"
       },
       "prices": {
         "external": {
-          "n": 75,
+          "n": 76,
           "mean": 3.4,
           "sd": 0.0,
           "min": 3.4,
           "max": 3.4
         },
         "internal": {
-          "n": 75,
+          "n": 76,
           "mean": 2.9,
           "sd": 0.0,
           "min": 2.9,
           "max": 2.9
         },
         "students": {
-          "n": 75,
+          "n": 76,
           "mean": 2.5,
           "sd": 0.0,
           "min": 2.5,
@@ -47482,15 +47488,15 @@
     {
       "facility": "FUSION meal",
       "line": "FRESH ISLAND",
-      "dishDays": 75,
+      "dishDays": 76,
       "dishes": [
         {
           "id": 142,
           "name": "Salad Buffet",
           "nameDe": "Salat Buffet",
-          "count": 75,
+          "count": 76,
           "firstSeen": "2026-09-07",
-          "lastSeen": "2026-12-18",
+          "lastSeen": "2026-12-21",
           "dates": [
             "2026-09-07",
             "2026-09-08",
@@ -47566,7 +47572,8 @@
             "2026-12-15",
             "2026-12-16",
             "2026-12-17",
-            "2026-12-18"
+            "2026-12-18",
+            "2026-12-21"
           ]
         }
       ]
@@ -47574,15 +47581,15 @@
     {
       "facility": "FUSION meal",
       "line": "GLOBETROTTER",
-      "dishDays": 75,
+      "dishDays": 76,
       "dishes": [
         {
           "id": 139,
           "name": "Hot Buffet",
           "nameDe": "Warmes Buffet",
-          "count": 75,
+          "count": 76,
           "firstSeen": "2026-09-07",
-          "lastSeen": "2026-12-18",
+          "lastSeen": "2026-12-21",
           "dates": [
             "2026-09-07",
             "2026-09-08",
@@ -47658,7 +47665,8 @@
             "2026-12-15",
             "2026-12-16",
             "2026-12-17",
-            "2026-12-18"
+            "2026-12-18",
+            "2026-12-21"
           ]
         }
       ]
@@ -48528,15 +48536,15 @@
     {
       "facility": "FUSION meal",
       "line": "POWER KITCHEN",
-      "dishDays": 75,
+      "dishDays": 76,
       "dishes": [
         {
           "id": 141,
           "name": "Protein Buffet",
           "nameDe": "Protein Buffet",
-          "count": 75,
+          "count": 76,
           "firstSeen": "2026-09-07",
-          "lastSeen": "2026-12-18",
+          "lastSeen": "2026-12-21",
           "dates": [
             "2026-09-07",
             "2026-09-08",
@@ -48612,7 +48620,8 @@
             "2026-12-15",
             "2026-12-16",
             "2026-12-17",
-            "2026-12-18"
+            "2026-12-18",
+            "2026-12-21"
           ]
         }
       ]
