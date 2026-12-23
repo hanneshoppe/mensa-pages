@@ -2005,3 +2005,6 @@ dish_id,date,facility,facility_id,line,name_en,name_de,diet,first_seen_at,last_s
 139,2026-12-22,FUSION meal,20,GLOBETROTTER,Hot Buffet,Warmes Buffet,vegetarian,2026-12-22T04:10:21Z,2026-12-22T04:10:21Z,,2.5,2.9,3.4,,,,,,,
 141,2026-12-22,FUSION meal,20,POWER KITCHEN,Protein Buffet,Protein Buffet,vegan,2026-12-22T04:10:21Z,2026-12-22T04:10:21Z,,2.5,2.9,3.4,,,,,,,
 142,2026-12-22,FUSION meal,20,FRESH ISLAND,Salad Buffet,Salat Buffet,vegan,2026-12-22T04:10:21Z,2026-12-22T04:10:21Z,,2.5,2.9,3.4,,,,,,,
+139,2026-12-23,FUSION meal,20,GLOBETROTTER,Hot Buffet,Warmes Buffet,vegetarian,2026-12-23T04:13:46Z,2026-12-23T04:13:46Z,,2.5,2.9,3.4,,,,,,,
+141,2026-12-23,FUSION meal,20,POWER KITCHEN,Protein Buffet,Protein Buffet,vegan,2026-12-23T04:13:46Z,2026-12-23T04:13:46Z,,2.5,2.9,3.4,,,,,,,
+142,2026-12-23,FUSION meal,20,FRESH ISLAND,Salad Buffet,Salat Buffet,vegan,2026-12-23T04:13:46Z,2026-12-23T04:13:46Z,,2.5,2.9,3.4,,,,,,,
